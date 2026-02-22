@@ -1,0 +1,843 @@
+[
+    {
+        "id": 1,
+        "question": {
+            "en": "Which country won the 2022 FIFA World Cup?",
+            "ar": "أي دولة فازت بكأس العالم 2022؟",
+            "ku": "کام وڵات جامی جیهانی ٢٠٢٢ی بردەوە؟"
+        },
+        "options": {
+            "en": ["France", "Brazil", "Argentina", "Germany"],
+            "ar": ["فرنسا", "البرازيل", "الأرجنتين", "ألمانيا"],
+            "ku": ["فەڕەنسا", "بەڕازیل", "ئەرجەنتین", "ئەڵمانیا"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Argentina won the 2022 World Cup by defeating France on penalties.",
+            "ar": "فازت الأرجنتين بكأس العالم 2022 بفوزها على فرنسا بركلات الترجيح.",
+            "ku": "ئەرجەنتین جامی جیهانی ٢٠٢٢ی بردەوە دوای بردنەوەی لە فەڕەنسا بە لێدانە یەکلاکەرەوەکان."
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "en": "How many players are on the field for one team?",
+            "ar": "كم عدد اللاعبين في الملعب لفريق واحد؟",
+            "ku": "ژمارەی یاریزانانی یەک تیم لە ناو یاریگادا چەندە؟"
+        },
+        "options": {
+            "en": ["9", "10", "11", "12"],
+            "ar": ["٩", "١٠", "١١", "١٢"],
+            "ku": ["٩", "١٠", "١١", "١٢"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "A standard football team consists of 11 players including the goalkeeper.",
+            "ar": "يتكون فريق كرة القدم القياسي من 11 لاعباً بما في ذلك حارس المرمى.",
+            "ku": "تیمێکی ستانداردی تۆپی پێ لە ١١ یاریزان پێکهاتووە بە گۆڵپارێزەوە."
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "en": "Who has won the most Ballon d'Or awards?",
+            "ar": "من فاز بأكبر عدد من جوائز الكرة الذهبية؟",
+            "ku": "کێ زۆرترین خەڵاتی تۆپی ئاڵتوونی بەدەستهێناوە؟"
+        },
+        "options": {
+            "en": ["Cristiano Ronaldo", "Lionel Messi", "Zinedine Zidane", "Ronaldinho"],
+            "ar": ["كريستيانو رونالدو", "ليونيل ميسي", "زين الدين زيدان", "رونالدينيو"],
+            "ku": ["کریستیانۆ ڕۆناڵدۆ", "لیۆنێل مێسی", "زینەدین زیدان", "ڕۆناڵدینیۆ"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Lionel Messi holds the record for the most Ballon d'Or awards.",
+            "ar": "ليونيل ميسي يحمل الرقم القياسي لأكبر عدد من جوائز الكرة الذهبية.",
+            "ku": "لیۆنێل مێسی خاوەنی ژمارەی پێوانەییە بۆ زۆرترین خەڵاتی تۆپی ئاڵتوونی."
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "en": "Which country has won the most World Cups?",
+            "ar": "أي دولة فازت بأكبر عدد من بطولات كأس العالم؟",
+            "ku": "کام وڵات زۆرترین جامی جیهانی بردووەتەوە؟"
+        },
+        "options": {
+            "en": ["Germany", "Italy", "Brazil", "Argentina"],
+            "ar": ["ألمانيا", "إيطاليا", "البرازيل", "الأرجنتين"],
+            "ku": ["ئەڵمانیا", "ئیتاڵیا", "بەڕازیل", "ئەرجەنتین"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Brazil has won the World Cup 5 times.",
+            "ar": "فازت البرازيل بكأس العالم 5 مرات.",
+            "ku": "بەڕازیل ٥ جار جامی جیهانی بردووەتەوە."
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "en": "What is the standard duration of a football match?",
+            "ar": "ما هي المدة القياسية لمباراة كرة القدم؟",
+            "ku": "ماوەی ستانداردی یارییەکی تۆپی پێ چەندە؟"
+        },
+        "options": {
+            "en": ["45 mins", "60 mins", "90 mins", "100 mins"],
+            "ar": ["٤٥ دقيقة", "٦٠ دقيقة", "٩٠ دقيقة", "١٠٠ دقيقة"],
+            "ku": ["٤٥ خولەک", "٦٠ خولەک", "٩٠ خولەک", "١٠٠ خولەک"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "A match consists of two halves of 45 minutes each, totaling 90 minutes.",
+            "ar": "تتكون المباراة من شوطين مدة كل منهما 45 دقيقة، أي ما مجموعه 90 دقيقة.",
+            "ku": "یارییەک لە دوو گێمی ٤٥ خولەکی پێکهاتووە، کە دەکاتە ٩٠ خولەک."
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "en": "Which club is known as 'The Red Devils'?",
+            "ar": "أي نادٍ يُعرف بـ 'الشياطين الحمر'؟",
+            "ku": "کام یانە بە 'شەیتانە سوورەکان' ناسراوە؟"
+        },
+        "options": {
+            "en": ["Liverpool", "Manchester United", "Arsenal", "Bayern Munich"],
+            "ar": ["ليفربول", "مانشستر يونايتد", "أرسنال", "بايرن ميونيخ"],
+            "ku": ["لیڤەرپوڵ", "مانچێستەر یونایتد", "ئارسیناڵ", "بایرن میونشن"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Manchester United is famously known as The Red Devils.",
+            "ar": "يشتهر مانشستر يونايتد بلقب الشياطين الحمر.",
+            "ku": "مانچێستەر یونایتد بە ناوی شەیتانە سوورەکان ناسراوە."
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "en": "Who is the all-time top scorer for Portugal?",
+            "ar": "من هو الهداف التاريخي للبرتغال؟",
+            "ku": "گۆڵکاری مێژوویی پورتوگال کێیە؟"
+        },
+        "options": {
+            "en": ["Eusébio", "Luis Figo", "Cristiano Ronaldo", "Deco"],
+            "ar": ["أوزيبيو", "لويس فيغو", "كريستيانو رونالدو", "ديكو"],
+            "ku": ["ئۆزێبیۆ", "لویس فیگۆ", "کریستیانۆ ڕۆناڵدۆ", "دیکۆ"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Cristiano Ronaldo is the all-time top scorer for Portugal and in international football history.",
+            "ar": "كريستيانو رونالدو هو الهداف التاريخي للبرتغال وفي تاريخ كرة القدم الدولية.",
+            "ku": "کریستیانۆ ڕۆناڵدۆ گۆڵکاری مێژوویی پورتوگال و مێژووی تۆپی پێی نێودەوڵەتییە."
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "en": "In which country was the 2010 World Cup held?",
+            "ar": "في أي دولة أقيمت كأس العالم 2010؟",
+            "ku": "جامی جیهانی ٢٠١٠ لە کام وڵات بەڕێوەچوو؟"
+        },
+        "options": {
+            "en": ["Germany", "Brazil", "South Africa", "Russia"],
+            "ar": ["ألمانيا", "البرازيل", "جنوب أفريقيا", "روسيا"],
+            "ku": ["ئەڵمانیا", "بەڕازیل", "ئەفریقای باشوور", "ڕووسیا"]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "South Africa was the first African nation to host the World Cup.",
+            "ar": "كانت جنوب أفريقيا أول دولة أفريقية تستضيف كأس العالم.",
+            "ku": "ئەفریقای باشوور یەکەم وڵاتی ئەفریقی بوو کە میوانداری جامی جیهانی کرد."
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "en": "What does VAR stand for?",
+            "ar": "ماذا يعني اختصار VAR؟",
+            "ku": "کورتکراوەی VAR چییە؟"
+        },
+        "options": {
+            "en": ["Video Assistant Referee", "Virtual Area Rule", "Video Action Replay", "Virtual Assistant Referee"],
+            "ar": ["حكم الفيديو المساعد", "قاعدة المنطقة الافتراضية", "إعادة الفيديو", "حكم مساعد افتراضي"],
+            "ku": ["ناوبژیوانی یاریدەدەری ڤیدیۆیی", "یاسای ناوچەی خەیاڵی", "دووبارەکردنەوەی ڤیدیۆیی", "ناوبژیوانی یاریدەدەری خەیاڵی"]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "VAR stands for Video Assistant Referee.",
+            "ar": "VAR تعني حكم الفيديو المساعد.",
+            "ku": "VAR بە واتای ناوبژیوانی یاریدەدەری ڤیدیۆیی دێت."
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "en": "Which player is nicknamed 'The Flea' (La Pulga)?",
+            "ar": "أي لاعب يلقب بـ 'البرغوث'؟",
+            "ku": "کام یاریزان نازناوی 'ئەسپێ'ی هەیە؟"
+        },
+        "options": {
+            "en": ["Xavi", "Iniesta", "Messi", "Maradona"],
+            "ar": ["تشافي", "إنييستا", "ميسي", "مارادونا"],
+            "ku": ["چاڤی", "ئینیێستا", "مێسی", "مارادۆنا"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Lionel Messi is affectionately known as La Pulga due to his stature and agility.",
+            "ar": "يُعرف ليونيل ميسي بمودة باسم البرغوث بسبب قامته ورشاقته.",
+            "ku": "لیۆنێل مێسی بە خۆشەویستییەوە بە ئەسپێ ناسراوە بەهۆی باڵا و چالاکییەکەیەوە."
+        }
+    }
+    ,
+    {
+        "id": 11,
+        "question": {
+            "en": "Who won the 2018 FIFA World Cup?",
+            "ar": "من فاز بكأس العالم 2018؟",
+            "ku": "کێ جامی جیهانی ٢٠١٨ی بردەوە؟"
+        },
+        "options": {
+            "en": ["Croatia", "Brazil", "France", "Spain"],
+            "ar": ["كرواتيا", "البرازيل", "فرنسا", "إسبانيا"],
+            "ku": ["کرواتیا", "بەڕازیل", "فەڕەنسا", "ئیسپانیا"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "France defeated Croatia 4-2 in the final.",
+            "ar": "فازت فرنسا على كرواتيا 4-2 في المباراة النهائية.",
+            "ku": "فەڕەنسا لە یاری کۆتاییدا ٤-٢ لە کرواتیای بردەوە."
+        }
+    },
+    {
+        "id": 12,
+        "question": {
+            "en": "Which club plays at the Santiago Bernabéu stadium?",
+            "ar": "أي نادٍ يلعب في ملعب سانتياغو برنابيو؟",
+            "ku": "کام یانە لە یاریگای سانتیاگۆ بێرنابیۆ یاری دەکات؟"
+        },
+        "options": {
+            "en": ["Barcelona", "Real Madrid", "Atletico Madrid", "Sevilla"],
+            "ar": ["برشلونة", "ريال مدريد", "أتلتيكو مدريد", "إشبيلية"],
+            "ku": ["بەرشەلۆنە", "ڕیاڵ مەدرید", "ئەتلەتیکۆ مەدرید", "سیڤییا"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Santiago Bernabéu has been the home stadium of Real Madrid since 1947.",
+            "ar": "ملعب سانتياغو برنابيو هو معقل ريال مدريد منذ عام 1947.",
+            "ku": "سانتیاگۆ بێرنابیۆ لە ساڵی ١٩٤٧ـەوە یاریگای تایبەتی ڕیاڵ مەدریدە."
+        }
+    },
+    {
+        "id": 13,
+        "question": {
+            "en": "Who is known as 'The King of Football'?",
+            "ar": "من يُعرف بـ 'ملك كرة القدم'؟",
+            "ku": "کێ بە 'پاشای تۆپی پێ' ناسراوە؟"
+        },
+        "options": {
+            "en": ["Maradona", "Pele", "Messi", "Zidane"],
+            "ar": ["مارادونا", "بيليه", "ميسي", "زيدان"],
+            "ku": ["مارادۆنا", "پیلێ", "مێسی", "زیدان"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Pelé is widely regarded as the greatest player of all time and is nicknamed 'O Rei' (The King).",
+            "ar": "يُعتبر بيليه على نطاق واسع أعظم لاعب في كل العصور ويُلقب بـ 'الملك'.",
+            "ku": "پیلێ بە یەکێک لە مەزنترین یاریزانەکان دادەنرێت و نازناوی 'پاشا'ی هەیە."
+        }
+    },
+    {
+        "id": 14,
+        "question": {
+            "en": "Which country hosted the first ever World Cup in 1930?",
+            "ar": "أي دولة استضافت أول كأس عالم على الإطلاق في عام 1930؟",
+            "ku": "کام وڵات میوانداری یەکەمین جامی جیهانی کرد لە ساڵی ١٩٣٠؟"
+        },
+        "options": {
+            "en": ["Italy", "Brazil", "Uruguay", "England"],
+            "ar": ["إيطاليا", "البرازيل", "أوروغواي", "إنجلترا"],
+            "ku": ["ئیتاڵیا", "بەڕازیل", "ئۆرۆگوای", "ئینگلتەرا"]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Uruguay hosted and won the first World Cup in 1930.",
+            "ar": "استضافت أوروغواي وفازت بأول كأس عالم في عام 1930.",
+            "ku": "ئۆرۆگوای میوانداری کرد و یەکەمین جامی جیهانی بردەوە لە ساڵی ١٩٣٠."
+        }
+    },
+    {
+        "id": 15,
+        "question": {
+            "en": "Which player scored the famous 'Hand of God' goal?",
+            "ar": "أي لاعب سجل هدف 'يد الله' الشهير؟",
+            "ku": "کام یاریزان گۆڵی بەناوبانگی 'دەستی خودا'ی تۆمارکرد؟"
+        },
+        "options": {
+            "en": ["Pelé", "Maradona", "Ronaldo", "Platini"],
+            "ar": ["بيليه", "مارادونا", "رونالدو", "بلاتيني"],
+            "ku": ["پیلێ", "مارادۆنا", "ڕۆناڵدۆ", "پلاتینی"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Diego Maradona scored with his hand against England in the 1986 World Cup.",
+            "ar": "سجل دييغو مارادونا بيده ضد إنجلترا في كأس العالم 1986.",
+            "ku": "دیێگۆ مارادۆنا لە جامی جیهانی ١٩٨٦ بە دەست گۆڵی لە ئینگلتەرا کرد."
+        }
+    },
+    {
+        "id": 16,
+        "question": {
+            "en": "How many yellow cards result in a red card?",
+            "ar": "كم عدد البطاقات الصفراء التي تؤدي إلى بطاقة حمراء؟",
+            "ku": "چەند کارتی زەرد دەبێتە هۆی کارتی سوور؟"
+        },
+        "options": {
+            "en": ["1", "2", "3", "4"],
+            "ar": ["١", "٢", "٣", "٤"],
+            "ku": ["١", "٢", "٣", "٤"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "A player is sent off after receiving a second yellow card.",
+            "ar": "يُطرد اللاعب بعد حصوله على البطاقة الصفراء الثانية.",
+            "ku": "یاریزان دەکرێتە دەرەوە دوای وەرگرتنی دووەم کارتی زەرد."
+        }
+    },
+    {
+        "id": 17,
+        "question": {
+            "en": "Which team has won the most Champions League titles?",
+            "ar": "أي فريق فاز بأكبر عدد من ألقاب دوري أبطال أوروبا؟",
+            "ku": "کام یانە زۆرترین نازناوی چامپیۆنز لیگی بردووەتەوە؟"
+        },
+        "options": {
+            "en": ["AC Milan", "Liverpool", "Real Madrid", "Bayern Munich"],
+            "ar": ["ميلان", "ليفربول", "ريال مدريد", "بايرن ميونيخ"],
+            "ku": ["ئەی سی میلان", "لیڤەرپوڵ", "ڕیاڵ مەدرید", "بایرن میونشن"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Real Madrid has won the Champions League a record 14 times (as of 2023).",
+            "ar": "فاز ريال مدريد بدوري أبطال أوروبا 14 مرة كرقم قياسي (حتى عام 2023).",
+            "ku": "ڕیاڵ مەدرید خاوەنی ژمارەی پێوانەییە بە بردنەوەی ١٤ نازناو (تا ساڵی ٢٠٢٣)."
+        }
+    },
+    {
+        "id": 18,
+        "question": {
+            "en": "Who is the only goalkeeper to win the Ballon d'Or?",
+            "ar": "من هو حارس المرمى الوحيد الذي فاز بالكرة الذهبية؟",
+            "ku": "تەنها گۆڵپارێز کێیە کە تۆپی ئاڵتوونی بردووەتەوە؟"
+        },
+        "options": {
+            "en": ["Oliver Kahn", "Lev Yashin", "Manuel Neuer", "Buffon"],
+            "ar": ["أوليفر كان", "ليف ياشين", "مانويل نوير", "بوفون"],
+            "ku": ["ئۆلیڤەر کان", "لیڤ یاشین", "مانوێل نۆیەر", "بوفۆن"]
+        },
+        "correct_answer": "B",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Lev Yashin, known as the 'Black Spider', won the award in 1963.",
+            "ar": "فاز ليف ياشين، المعروف بـ 'العنكبوت الأسود'، بالجائزة عام 1963.",
+            "ku": "لیڤ یاشین، کە بە 'جاڵجاڵۆکەی ڕەش' ناسرابوو، لە ساڵی ١٩٦٣ خەڵاتەکەی بردەوە."
+        }
+    },
+    {
+        "id": 19,
+        "question": {
+            "en": "Which English club is nicknamed 'The Gunners'?",
+            "ar": "أي نادٍ إنجليزي يلقب بـ 'المدفعجية'؟",
+            "ku": "کام یانەی ئینگلیزی نازناوی 'تۆپچییەکان'ی هەیە؟"
+        },
+        "options": {
+            "en": ["Chelsea", "Tottenham", "Arsenal", "West Ham"],
+            "ar": ["تشيلسي", "توتنهام", "أرسنال", "وست هام"],
+            "ku": ["چێڵسی", "تۆتنهام", "ئارسیناڵ", "وێستهام"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Arsenal FC is known as The Gunners due to their cannon emblem.",
+            "ar": "يُعرف نادي أرسنال بـ المدفعجية بسبب شعار المدفع.",
+            "ku": "ئارسیناڵ بە تۆپچییەکان ناسراوە بەهۆی دروشمی تۆپەکەیانەوە."
+        }
+    },
+    {
+        "id": 20,
+        "question": {
+            "en": "Who holds the record for most goals in World Cup history?",
+            "ar": "من يحمل الرقم القياسي لأكبر عدد من الأهداف في تاريخ كأس العالم؟",
+            "ku": "کێ خاوەنی زۆرترین گۆڵە لە مێژووی جامی جیهانیدا؟"
+        },
+        "options": {
+            "en": ["Ronaldo Nazario", "Miroslav Klose", "Gerd Muller", "Pelé"],
+            "ar": ["رونالدو نازاريو", "ميروسلاف كلوزه", "جيرد مولر", "بيليه"],
+            "ku": ["ڕۆناڵدۆ نازاریۆ", "میرۆسلاڤ کلۆزە", "گێرد مۆلەر", "پیلێ"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Miroslav Klose of Germany scored 16 goals across 4 World Cups.",
+            "ar": "سجل ميروسلاف كلوزه الألماني 16 هدفاً في 4 بطولات كأس عالم.",
+            "ku": "میرۆسلاڤ کلۆزەی ئەڵمانی ١٦ گۆڵی لە ٤ جامی جیهانیدا تۆمارکردووە."
+        }
+    },
+    {
+        "id": 21,
+        "question": {
+            "en": "Which country won the Euro 2016 championship?",
+            "ar": "أي دولة فازت ببطولة يورو 2016؟",
+            "ku": "کام وڵات جامی یۆرۆی ٢٠١٦ی بردەوە؟"
+        },
+        "options": {
+            "en": ["France", "Germany", "Portugal", "Italy"],
+            "ar": ["فرنسا", "ألمانيا", "البرتغال", "إيطاليا"],
+            "ku": ["فەڕەنسا", "ئەڵمانیا", "پورتوگال", "ئیتاڵیا"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Portugal defeated France 1-0 in the final to win Euro 2016.",
+            "ar": "فازت البرتغال على فرنسا 1-0 في النهائي لتفوز بلقب يورو 2016.",
+            "ku": "پورتوگال لە یاری کۆتاییدا ١-٠ لە فەڕەنسای بردەوە و یۆرۆی ٢٠١٦ی بەدەستهێنا."
+        }
+    },
+    {
+        "id": 22,
+        "question": {
+            "en": "What is the penalty distance from the goal?",
+            "ar": "ما هي مسافة ركلة الجزاء عن المرمى؟",
+            "ku": "دووری لێدانی سزا (پێناڵتی) لە گۆڵەوە چەندە؟"
+        },
+        "options": {
+            "en": ["9 meters", "10 meters", "11 meters", "12 meters"],
+            "ar": ["٩ أمتار", "١٠ أمتار", "١١ متر", "١٢ متر"],
+            "ku": ["٩ مەتر", "١٠ مەتر", "١١ مەتر", "١٢ مەتر"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The penalty spot is located 11 meters (12 yards) from the goal line.",
+            "ar": "تقع نقطة الجزاء على بعد 11 متراً (12 ياردة) من خط المرمى.",
+            "ku": "خاڵی لێدانی سزا ١١ مەتر (١٢ یارد) لە هێڵی گۆڵەوە دوورە."
+        }
+    },
+    {
+        "id": 23,
+        "question": {
+            "en": "Who managed Manchester City to the Treble in 2023?",
+            "ar": "من قاد مانشستر سيتي للثلاثية عام 2023؟",
+            "ku": "کێ ڕاهێنەرایەتی مانچێستەر سیتی کرد بۆ بردنەوەی سیانییە مێژووییەکە لە ٢٠٢٣؟"
+        },
+        "options": {
+            "en": ["Jurgen Klopp", "Pep Guardiola", "Carlo Ancelotti", "Mikel Arteta"],
+            "ar": ["يورغن كلوب", "بيب غوارديولا", "كارلو أنشيلوتي", "ميكيل أرتيتا"],
+            "ku": ["یۆرگن کلۆپ", "پێپ گواردیۆلا", "کارلۆ ئەنچیلۆتی", "میکێل ئارتێتا"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Pep Guardiola led Man City to win the Premier League, FA Cup, and Champions League.",
+            "ar": "قاد بيب غوارديولا مانشستر سيتي للفوز بالدوري الإنجليزي وكأس الاتحاد ودوري الأبطال.",
+            "ku": "پێپ گواردیۆلا مانچێستەر سیتی گەیاندە بردنەوەی پریمەرلیگ، جامی یەکێتی، و چامپیۆنزلیگ."
+        }
+    },
+    {
+        "id": 24,
+        "question": {
+            "en": "Which African player won the Ballon d'Or in 1995?",
+            "ar": "أي لاعب أفريقي فاز بالكرة الذهبية عام 1995؟",
+            "ku": "کام یاریزانی ئەفریقی تۆپی ئاڵتوونی ساڵی ١٩٩٥ی بردەوە؟"
+        },
+        "options": {
+            "en": ["Didier Drogba", "Samuel Eto'o", "George Weah", "Mo Salah"],
+            "ar": ["ديدييه دروجبا", "صامويل إيتو", "جورج ويا", "محمد صلاح"],
+            "ku": ["دیدیێ درۆگبا", "ساموێل ئیتۆ", "جۆرج ویا", "محەمەد سەڵاح"]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "George Weah from Liberia is the only African player to have won the Ballon d'Or.",
+            "ar": "جورج ويا من ليبيريا هو اللاعب الأفريقي الوحيد الذي فاز بالكرة الذهبية.",
+            "ku": "جۆرج ویا لە لیبێریا تاکە یاریزانی ئەفریقییە کە تۆپی ئاڵتوونی بردبێتەوە."
+        }
+    },
+    {
+        "id": 25,
+        "question": {
+            "en": "What color card does the referee show to send a player off?",
+            "ar": "ما لون البطاقة التي يظهرها الحكم لطرد اللاعب؟",
+            "ku": "ناوبژیوان کارتی چ ڕەنگێک بەرز دەکاتەوە بۆ دەرکردنی یاریزان؟"
+        },
+        "options": {
+            "en": ["Yellow", "Red", "Blue", "Green"],
+            "ar": ["أصفر", "أحمر", "أزرق", "أخضر"],
+            "ku": ["زەرد", "سوور", "شین", "سەوز"]
+        },
+        "correct_answer": "B",
+        "points": 5,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "A red card signifies that a player has been sent off the field.",
+            "ar": "البطاقة الحمراء تعني أن اللاعب قد طرد من الملعب.",
+            "ku": "کارتی سوور مانای ئەوەیە یاریزانەکە لە یاریگا کراوەتە دەرەوە."
+        }
+    },
+    {
+        "id": 26,
+        "question": {
+            "en": "Which country is home to the club 'Ajax'?",
+            "ar": "أي دولة هي موطن نادي 'أياكس'؟",
+            "ku": "یانەی 'ئەیاکس' سەر بە کام وڵاتە؟"
+        },
+        "options": {
+            "en": ["Belgium", "Germany", "Netherlands", "France"],
+            "ar": ["بلجيكا", "ألمانيا", "هولندا", "فرنسا"],
+            "ku": ["بەلجیکا", "ئەڵمانیا", "هۆڵەندا", "فەڕەنسا"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Ajax is a famous football club based in Amsterdam, Netherlands.",
+            "ar": "أياكس هو نادٍ شهير لكرة القدم مقره في أمستردام، هولندا.",
+            "ku": "ئەیاکس یانەیەکی بەناوبانگی تۆپی پێیە کە بنکەکەی لە ئەمستەردامە، هۆڵەندا."
+        }
+    },
+    {
+        "id": 27,
+        "question": {
+            "en": "Who is the manager known as 'The Special One'?",
+            "ar": "من هو المدرب المعروف بلقب 'سبيشل وان'؟",
+            "ku": "کێ ئەو ڕاهێنەرەیە کە بە 'سپێشەڵ وەن' (تایبەتەکە) ناسراوە؟"
+        },
+        "options": {
+            "en": ["Alex Ferguson", "Jose Mourinho", "Arsene Wenger", "Conte"],
+            "ar": ["أليكس فيرجسون", "جوزيه مورينيو", "أرسين فينجر", "كونتي"],
+            "ku": ["ئەلێکس فێرگسۆن", "جۆزێ مۆرینیۆ", "ئارسن ڤینگەر", "کۆنتی"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Jose Mourinho famously called himself 'The Special One' during his first Chelsea press conference.",
+            "ar": "أطلق جوزيه مورينيو على نفسه لقب 'سبيشل وان' خلال مؤتمره الصحفي الأول في تشيلسي.",
+            "ku": "جۆزێ مۆرینیۆ لە یەکەم کۆنگرەی ڕۆژنامەوانی چێڵسیدا خۆی ناونا 'سپێشەڵ وەن'."
+        }
+    },
+    {
+        "id": 28,
+        "question": {
+            "en": "How often is the FIFA World Cup held?",
+            "ar": "كم مرة تقام كأس العالم لكرة القدم؟",
+            "ku": "جامی جیهانی تۆپی پێ چەند ساڵ جارێک بەڕێوەدەچێت؟"
+        },
+        "options": {
+            "en": ["Every year", "Every 2 years", "Every 4 years", "Every 5 years"],
+            "ar": ["كل عام", "كل عامين", "كل 4 سنوات", "كل 5 سنوات"],
+            "ku": ["هەموو ساڵێک", "هەموو ٢ ساڵ جارێک", "هەموو ٤ ساڵ جارێک", "هەموو ٥ ساڵ جارێک"]
+        },
+        "correct_answer": "C",
+        "points": 5,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The World Cup has been held every four years since 1930 (except 1942 and 1946).",
+            "ar": "تقام كأس العالم كل أربع سنوات منذ عام 1930 (باستثناء 1942 و 1946).",
+            "ku": "جامی جیهانی لە ساڵی ١٩٣٠ـەوە هەموو چوار ساڵ جارێک بەڕێوەدەچێت (جگە لە ١٩٤٢ و ١٩٤٦)."
+        }
+    },
+    {
+        "id": 29,
+        "question": {
+            "en": "Which player bit Giorgio Chiellini in the 2014 World Cup?",
+            "ar": "أي لاعب قام بعض جورجيو كيليني في كأس العالم 2014؟",
+            "ku": "کام یاریزان گازی لە جۆرجیۆ کیلینی گرت لە جامی جیهانی ٢٠١٤؟"
+        },
+        "options": {
+            "en": ["Diego Costa", "Luis Suárez", "Pepe", "Sergio Ramos"],
+            "ar": ["دييغو كوستا", "لويس سواريز", "بيبي", "سيرجيو راموس"],
+            "ku": ["دیێگۆ کۆستا", "لویس سوارێز", "پیپێ", "سێرجیۆ ڕامۆس"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Luis Suárez bit Chiellini during the Uruguay vs Italy match.",
+            "ar": "قام لويس سواريز بعض كيليني خلال مباراة أوروغواي وإيطاليا.",
+            "ku": "لویس سوارێز لە یاری نێوان ئۆرۆگوای و ئیتاڵیا گازی لە کیلینی گرت."
+        }
+    },
+    {
+        "id": 30,
+        "question": {
+            "en": "Which country won the first Women's World Cup in 1991?",
+            "ar": "أي دولة فازت بأول كأس عالم للسيدات عام 1991؟",
+            "ku": "کام وڵات یەکەمین جامی جیهانی ژنانی بردەوە لە ساڵی ١٩٩١؟"
+        },
+        "options": {
+            "en": ["China", "Germany", "Norway", "USA"],
+            "ar": ["الصين", "ألمانيا", "النرويج", "الولايات المتحدة"],
+            "ku": ["چین", "ئەڵمانیا", "نەرویج", "ئەمریکا"]
+        },
+        "correct_answer": "D",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "The USA won the inaugural Women's World Cup hosted in China.",
+            "ar": "فازت الولايات المتحدة بكأس العالم للسيدات الافتتاحية التي استضافتها الصين.",
+            "ku": "ئەمریکا یەکەمین جامی جیهانی ژنانی بردەوە کە لە چین بەڕێوەچوو."
+        }
+    },
+    {
+        "id": 31,
+        "question": {
+            "en": "Which stadium is often called 'The Theatre of Dreams'?",
+            "ar": "ما هو الملعب الذي يُطلق عليه غالباً 'مسرح الأحلام'؟",
+            "ku": "کام یاریگا بە 'شانۆی خەونەکان' ناسراوە؟"
+        },
+        "options": {
+            "en": ["Anfield", "Old Trafford", "Wembley", "Camp Nou"],
+            "ar": ["أنفيلد", "أولد ترافورد", "ويمبلي", "كامب نو"],
+            "ku": ["ئەنفیڵد", "ئۆڵد ترافۆرد", "وێمبڵی", "کامپ نو"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Old Trafford, home of Manchester United, was nicknamed 'The Theatre of Dreams' by Bobby Charlton.",
+            "ar": "أطلق بوبي تشارلتون على ملعب أولد ترافورد لقب 'مسرح الأحلام'.",
+            "ku": "بۆبی چارڵتۆن نازناوی 'شانۆی خەونەکان'ی بە یاریگای ئۆڵد ترافۆرد بەخشی."
+        }
+    },
+    {
+        "id": 32,
+        "question": {
+            "en": "Who won the Ballon d'Or in 2007, before the Messi-Ronaldo era?",
+            "ar": "من فاز بالكرة الذهبية عام 2007، قبل حقبة ميسي ورونالدو؟",
+            "ku": "کێ تۆپی ئاڵتوونی ٢٠٠٧ی بردەوە، پێش سەردەمی مێسی و ڕۆناڵدۆ؟"
+        },
+        "options": {
+            "en": ["Kaka", "Ronaldinho", "Cannavaro", "Shevchenko"],
+            "ar": ["كاكا", "رونالدينيو", "كانافارو", "شيفتشينكو"],
+            "ku": ["کاکا", "ڕۆناڵدینیۆ", "کاناکاڤارۆ", "شێڤچێنکۆ"]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Brazilian Kaka won the award in 2007 while playing for AC Milan.",
+            "ar": "فاز البرازيلي كاكا بالجائزة عام 2007 أثناء لعبه لميلان.",
+            "ku": "کاکای بەڕازیلی خەڵاتەکەی بردەوە لە ساڵی ٢٠٠٧ کاتێک یاری بۆ میلان دەکرد."
+        }
+    },
+    {
+        "id": 33,
+        "question": {
+            "en": "Which country does Zlatan Ibrahimovic represent?",
+            "ar": "أي دولة يمثلها زلاتان إبراهيموفيتش؟",
+            "ku": "زڵاتان ئیبراهیمۆڤیچ یاری بۆ کام وڵات دەکات؟"
+        },
+        "options": {
+            "en": ["Bosnia", "Sweden", "Croatia", "Poland"],
+            "ar": ["البوسنة", "السويد", "كرواتيا", "بولندا"],
+            "ku": ["بۆسنیا", "سوید", "کرواتیا", "پۆڵەندا"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Zlatan is the all-time leading goalscorer for Sweden.",
+            "ar": "زلاتان هو الهداف التاريخي للسويد.",
+            "ku": "زڵاتان گۆڵکاری مێژوویی هەڵبژاردەی سویدە."
+        }
+    },
+    {
+        "id": 34,
+        "question": {
+            "en": "What is the name of the German football league?",
+            "ar": "ما هو اسم الدوري الألماني لكرة القدم؟",
+            "ku": "ناوی خولی تۆپی پێی ئەڵمانیا چییە؟"
+        },
+        "options": {
+            "en": ["Serie A", "Ligue 1", "Bundesliga", "Eredivisie"],
+            "ar": ["الدوري الإيطالي", "الدوري الفرنسي", "الدوري الألماني", "الدوري الهولندي"],
+            "ku": ["سێریا ئەی", "لیگ ١", "بۆندسلیگا", "ئێرەدیڤایزی"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The top-tier football league in Germany is the Bundesliga.",
+            "ar": "دوري الدرجة الأولى لكرة القدم في ألمانيا هو الدوري الألماني (بوندسليغا).",
+            "ku": "بەرزترین ئاستی خولی تۆپی پێ لە ئەڵمانیا بۆندسلیگایە."
+        }
+    },
+    {
+        "id": 35,
+        "question": {
+            "en": "Who scored the winning goal in the 2010 World Cup final?",
+            "ar": "من سجل هدف الفوز في نهائي كأس العالم 2010؟",
+            "ku": "کێ گۆڵی بردنەوەی لە یاری کۆتایی جامی جیهانی ٢٠١٠ تۆمارکرد؟"
+        },
+        "options": {
+            "en": ["Xavi", "Torres", "Iniesta", "Villa"],
+            "ar": ["تشافي", "توريس", "إنييستا", "فيا"],
+            "ku": ["چاڤی", "تۆرێس", "ئینیێستا", "ڤیا"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Andres Iniesta scored the winning goal for Spain against Netherlands in extra time.",
+            "ar": "سجل أندريس إنييستا هدف الفوز لإسبانيا ضد هولندا في الوقت الإضافي.",
+            "ku": "ئەندرێس ئینیێستا گۆڵی بردنەوەی بۆ ئیسپانیا تۆمارکرد دژی هۆڵەندا لە کاتی زیادکراودا."
+        }
+    },
+    {
+        "id": 36,
+        "question": {
+            "en": "Which country won the Copa America in 2021?",
+            "ar": "أي دولة فازت بكوبا أمريكا في عام 2021؟",
+            "ku": "کام وڵات کۆپا ئەمەریکای ٢٠٢١ی بردەوە؟"
+        },
+        "options": {
+            "en": ["Brazil", "Argentina", "Chile", "Colombia"],
+            "ar": ["البرازيل", "الأرجنتين", "تشيلي", "كولومبيا"],
+            "ku": ["بەڕازیل", "ئەرجەنتین", "چیلی", "کۆڵۆمبیا"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Argentina defeated Brazil 1-0 in the final.",
+            "ar": "فازت الأرجنتين على البرازيل 1-0 في المباراة النهائية.",
+            "ku": "ئەرجەنتین لە یاری کۆتاییدا ١-٠ لە بەڕازیلی بردەوە."
+        }
+    },
+    {
+        "id": 37,
+        "question": {
+            "en": "Which team does Harry Kane play for (as of 2024)?",
+            "ar": "لأي فريق يلعب هاري كين (اعتباراً من 2024)؟",
+            "ku": "هاری کەین یاری بۆ کام یانە دەکات (لە ساڵی ٢٠٢٤)؟"
+        },
+        "options": {
+            "en": ["Tottenham", "Man City", "Bayern Munich", "Real Madrid"],
+            "ar": ["توتنهام", "مان سيتي", "بايرن ميونيخ", "ريال مدريد"],
+            "ku": ["تۆتنهام", "مان سیتی", "بایرن میونشن", "ڕیاڵ مەدرید"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Harry Kane transferred to Bayern Munich from Tottenham in 2023.",
+            "ar": "انتقل هاري كين إلى بايرن ميونيخ قادماً من توتنهام عام 2023.",
+            "ku": "هاری کەین لە ساڵی ٢٠٢٣ لە تۆتنهامەوە پەیوەندی بە بایرن میونشنەوە کرد."
+        }
+    },
+    {
+        "id": 38,
+        "question": {
+            "en": "How many teams participate in the Premier League?",
+            "ar": "كم عدد الفرق المشاركة في الدوري الإنجليزي الممتاز؟",
+            "ku": "چەند یانە بەشداری پریمەرلیگ دەکەن؟"
+        },
+        "options": {
+            "en": ["18", "20", "22", "24"],
+            "ar": ["١٨", "٢٠", "٢٢", "٢٤"],
+            "ku": ["١٨", "٢٠", "٢٢", "٢٤"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "There are 20 clubs in the English Premier League.",
+            "ar": "يوجد 20 نادياً في الدوري الإنجليزي الممتاز.",
+            "ku": "٢٠ یانە لە خولی نایابی ئینگلیزیدا هەن."
+        }
+    },
+    {
+        "id": 39,
+        "question": {
+            "en": "Who is the manager of Liverpool FC (as of 2024)?",
+            "ar": "من هو مدرب ليفربول (اعتباراً من 2024)؟",
+            "ku": "ڕاهێنەری لیڤەرپوڵ کێیە (لە ٢٠٢٤)؟"
+        },
+        "options": {
+            "en": ["Jurgen Klopp", "Arne Slot", "Pep Guardiola", "Thomas Tuchel"],
+            "ar": ["يورغن كلوب", "أرني سلوت", "بيب غوارديولا", "توماس توخيل"],
+            "ku": ["یۆرگن کلۆپ", "ئارنی سلۆت", "پێپ گواردیۆلا", "تۆماس توخێل"]
+        },
+        "correct_answer": "B",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Arne Slot replaced Jurgen Klopp as Liverpool manager in 2024.",
+            "ar": "حل أرني سلوت محل يورغن كلوب كمدرب لليفربول في عام 2024.",
+            "ku": "ئارنی سلۆت لە ساڵی ٢٠٢٤ شوێنی یۆرگن کلۆپی گرتەوە وەک ڕاهێنەری لیڤەرپوڵ."
+        }
+    },
+    {
+        "id": 40,
+        "question": {
+            "en": "Which country is home to the 'San Siro' stadium?",
+            "ar": "في أي دولة يقع ملعب 'سان سيرو'؟",
+            "ku": "یاریگای 'سان سیرۆ' دەکەوێتە کام وڵات؟"
+        },
+        "options": {
+            "en": ["Spain", "France", "Italy", "Portugal"],
+            "ar": ["إسبانيا", "فرنسا", "إيطاليا", "البرتغال"],
+            "ku": ["ئیسپانیا", "فەڕەنسا", "ئیتاڵیا", "پورتوگال"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The San Siro is located in Milan, Italy.",
+            "ar": "يقع سان سيرو في ميلانو، إيطاليا.",
+            "ku": "سان سیرۆ دەکەوێتە میلانۆ لە ئیتاڵیا."
+        }
+    }
+]

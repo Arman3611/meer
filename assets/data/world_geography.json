@@ -1,0 +1,633 @@
+[
+    {
+        "id": 1,
+        "question": {
+            "en": "What is the capital of Japan?",
+            "ar": "ما هي عاصمة اليابان؟",
+            "ku": "پایتەختی ژاپۆن کوێیە؟"
+        },
+        "options": {
+            "en": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
+            "ar": ["سيول", "بكين", "طوكيو", "بانكوك"],
+            "ku": ["سیۆل", "پەکین", "تۆکیۆ", "بانکۆک"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Tokyo is the most populous metropolitan area in the world.",
+            "ar": "طوكيو هي المنطقة الحضרית الأكثر اكتظاظاً بالسكان في العالم.",
+            "ku": "تۆکیۆ پڕ دانیشتووترین ناوچەی شارستانییە لە جیهاندا."
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "en": "Which is the longest river in the world?",
+            "ar": "ما هو أطول نهر في العالم؟",
+            "ku": "درێژترین ڕووباری جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Amazon River", "Nile River", "Yangtze River", "Mississippi River"],
+            "ar": ["نهر الأمازون", "نهر النيل", "نهر يانغتسي", "نهر المسيسيبي"],
+            "ku": ["ڕووباری ئەمازۆن", "ڕووباری نیل", "ڕووباری یانگتسی", "ڕووباری میسیسیپی"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The Nile River is generally considered the longest, flowing north through Africa.",
+            "ar": "يعتبر نهر النيل عموماً الأطول، ويتدفق شمالاً عبر أفريقيا.",
+            "ku": "ڕووباری نیل بە گشتی بە درێژترین دادەنرێت و بە باکووری ئەفریقادا دەڕوات."
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "en": "Mount Everest is located in which mountain range?",
+            "ar": "في أي سلسلة جبلية يقع جبل إيفرست؟",
+            "ku": "چیای ئێڤێرێست دەکەوێتە کام زنجیرە چیاوە؟"
+        },
+        "options": {
+            "en": ["Andes", "Rockies", "Alps", "Himalayas"],
+            "ar": ["الأنديز", "روكي", "الألب", "الهملايا"],
+            "ku": ["ئەندێز", "ڕۆکی", "ئەڵپ", "هیمالایا"]
+        },
+        "correct_answer": "D",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Himalayas separate the plains of the Indian subcontinent from the Tibetan Plateau.",
+            "ar": "تفصل جبال الهملايا سهول شبه القارة الهندية عن هضبة التبت.",
+            "ku": "هیمالایا دەشتەکانی نیمچە کیشوەری هیندی لە بەرزاییەکانی تبت جیا دەکاتەوە."
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "en": "Which country has the most natural lakes?",
+            "ar": "أي دولة تمتلك أكبر عدد من البحيرات الطبيعية؟",
+            "ku": "کام وڵات زۆرترین دەریاچەی سروشتی هەیە؟"
+        },
+        "options": {
+            "en": ["USA", "Canada", "Russia", "Brazil"],
+            "ar": ["الولايات المتحدة", "كندا", "روسيا", "البرازيل"],
+            "ku": ["ئەمریکا", "کەنەدا", "ڕووسیا", "بەڕازیل"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Canada has more lakes than the rest of the world combined.",
+            "ar": "تمتلك كندا بحيرات أكثر من بقية العالم مجتمعاً.",
+            "ku": "کەنەدا دەریاچەی زیاتری هەیە لە هەموو جیهان بە یەکەوە."
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "en": "Which is the smallest country in the world by area?",
+            "ar": "ما هي أصغر دولة في العالم من حيث المساحة؟",
+            "ku": "بچووکترین وڵاتی جیهان لە ڕووی ڕووبەرەوە کامەیە؟"
+        },
+        "options": {
+            "en": ["Monaco", "Nauru", "Vatican City", "San Marino"],
+            "ar": ["موناكو", "ناورو", "مدينة الفاتيكان", "سان مارينو"],
+            "ku": ["مۆناکۆ", "ناورو", "ڤاتیکان", "سان مارینۆ"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Vatican City is an independent city-state enclaved within Rome, Italy.",
+            "ar": "مدينة الفاتيكان هي دولة مدينة مستقلة تقع داخل روما، إيطاليا.",
+            "ku": "ڤاتیکان دەوڵەت-شارێکی سەربەخۆیە کە دەکەوێتە ناو شاری ڕۆما لە ئیتاڵیا."
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "en": "Which desert is the largest in the world?",
+            "ar": "ما هي أكبر صحراء في العالم؟",
+            "ku": "گەورەترین بیابانی جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Sahara", "Gobi", "Antarctic Desert", "Arabian Desert"],
+            "ar": ["الصحراء الكبرى", "غوبي", "الصحراء القطبية الجنوبية", "الصحراء العربية"],
+            "ku": ["سەحارا", "گۆبی", "بیابانی ئەنتارکتیکا", "بیابانی عەرەبی"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "The Antarctic Desert covers the continent of Antarctica and is the largest.",
+            "ar": "تغطي الصحراء القطبية الجنوبية قارة القارة القطبية الجنوبية وهي الأكبر.",
+            "ku": "بیابانی ئەنتارکتیکا کیشوەری ئەنتارکتیکا دادەپۆشێت و گەورەترینە."
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "en": "In which country would you find the Pyramids of Giza?",
+            "ar": "في أي بلد توجد أهرامات الجيزة؟",
+            "ku": "ئەهرامەکانی گیزە لە کام وڵاتدان؟"
+        },
+        "options": {
+            "en": ["Mexico", "Peru", "Egypt", "Sudan"],
+            "ar": ["المكسيك", "بيرو", "مصر", "السودان"],
+            "ku": ["مەکسیک", "پیرۆ", "میسر", "سودان"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Pyramids are located on the Giza Plateau near Cairo, Egypt.",
+            "ar": "تقع الأهرامات على هضبة الجيزة بالقرب من القاهرة، مصر.",
+            "ku": "ئەهرامەکان دەکەونە بەرزاییەکانی گیزە لە نزیک قاهیرە، میسر."
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "en": "Which continent is known as the 'Dark Continent'?",
+            "ar": "أي قارة تعرف بـ 'القارة المظلمة'؟",
+            "ku": "کام کیشوەر بە 'کیشوەری تاریک' ناسراوە؟"
+        },
+        "options": {
+            "en": ["Asia", "South America", "Africa", "Australia"],
+            "ar": ["آسيا", "أمريكا الجنوبية", "أفريقيا", "أستراليا"],
+            "ku": ["ئاسیا", "ئەمریکای باشوور", "ئەفریقا", "ئوسترالیا"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Africa was referred to as the 'Dark Continent' by Europeans in the 19th century.",
+            "ar": "أشار الأوروبيون إلى أفريقيا بـ 'القارة المظلمة' في القرن التاسع عشر.",
+            "ku": "لە سەدەی نۆزدەدا ئەوروپییەکان ئەفریقایان بە 'کیشوەری تاریک' ناودەبرد."
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "en": "What is the capital of Australia?",
+            "ar": "ما هي عاصمة أستراليا؟",
+            "ku": "پایتەختی ئوسترالیا کوێیە؟"
+        },
+        "options": {
+            "en": ["Sydney", "Melbourne", "Canberra", "Perth"],
+            "ar": ["سيدني", "ملبورن", "كانبيرا", "بيرث"],
+            "ku": ["سیدنی", "مێلبۆرن", "کانبێرا", "پێرس"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Canberra was selected as the capital in 1908 as a compromise between Sydney and Melbourne.",
+            "ar": "تم اختيار كانبيرا كعاصمة في عام 1908 كحل وسط بين سيدني وملبورن.",
+            "ku": "کانبێرا لە ساڵی ١٩٠٨ وەک پایتەخت هەڵبژێردرا وەک ڕێکەوتنێک لە نێوان سیدنی و مێلبۆرن."
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "en": "Which country has the largest population?",
+            "ar": "أي دولة لديها أكبر عدد من السكان؟",
+            "ku": "کام وڵات زۆرترین دانیشتوانی هەیە؟"
+        },
+        "options": {
+            "en": ["China", "India", "USA", "Indonesia"],
+            "ar": ["الصين", "الهند", "الولايات المتحدة", "إندونيسيا"],
+            "ku": ["چین", "هیندستان", "ئەمریکا", "ئیندۆنیزیا"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "India surpassed China to become the most populous country in 2023.",
+            "ar": "تجاوزت الهند الصين لتصبح الدولة الأكثر اكتظاظاً بالسكان في عام 2023.",
+            "ku": "هیندستان پێش چین کەوت و بووە پڕ دانیشتووترین وڵات لە ساڵی ٢٠٢٣."
+        }
+    }
+,
+    {
+        "id": 11,
+        "question": {
+            "en": "Which ocean is the deepest in the world?",
+            "ar": "ما هو أعمق محيط في العالم؟",
+            "ku": "قووڵترین ئۆقیانووسی جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+            "ar": ["المحيط الأطلسي", "المحيط الهندي", "المحيط الهادئ", "المحيط المتجمد الشمالي"],
+            "ku": ["ئۆقیانووسی ئاتلانتیک", "ئۆقیانووسی هیند", "ئۆقیانووسی ئارام", "ئۆقیانووسی باکووری"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The Pacific Ocean contains the Mariana Trench, the deepest point on Earth.",
+            "ar": "يحتوي المحيط الهادئ على خندق ماريانا، أعمق نقطة على الأرض.",
+            "ku": "ئۆقیانووسی ئارام چاڵی ماریانای تێدایە کە قووڵترین خاڵی زەوییە."
+        }
+    },
+    {
+        "id": 12,
+        "question": {
+            "en": "What is the largest island in the world?",
+            "ar": "ما هي أكبر جزيرة في العالم؟",
+            "ku": "گەورەترین دوورگەی جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Madagascar", "Greenland", "New Guinea", "Borneo"],
+            "ar": ["مدغشقر", "غرينلاند", "غينيا الجديدة", "بورنيو"],
+            "ku": ["ماداگاسکار", "گرینلاند", "گینیای نوێ", "بۆرنیۆ"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Greenland is the world's largest island with an area of over 2 million square kilometers.",
+            "ar": "غرينلاند هي أكبر جزيرة في العالم بمساحة تزيد عن 2 مليون كيلومتر مربع.",
+            "ku": "گرینلاند گەورەترین دوورگەی جیهانە بە ڕووبەرێک زیاتر لە ٢ ملیۆن کیلۆمەتری چوارگۆشە."
+        }
+    },
+    {
+        "id": 13,
+        "question": {
+            "en": "Which country is known as the 'Land of the Rising Sun'?",
+            "ar": "أي بلد يعرف بـ 'أرض الشمس المشرقة'؟",
+            "ku": "کام وڵات بە 'وڵاتی خۆری هەڵاتوو' ناسراوە؟"
+        },
+        "options": {
+            "en": ["China", "Japan", "South Korea", "Thailand"],
+            "ar": ["الصين", "اليابان", "كوريا الجنوبية", "تايلاند"],
+            "ku": ["چین", "ژاپۆن", "کۆریای باشوور", "تایلەند"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Japan is called 'Nippon' or 'Nihon' which means 'origin of the sun'.",
+            "ar": "يسمى اليابان 'نيبون' أو 'نيهون' والتي تعني 'أصل الشمس'.",
+            "ku": "ژاپۆن بە 'نیپۆن' یان 'نیهۆن' ناودەبرێت کە بە واتای 'سەرچاوەی خۆر' دێت."
+        }
+    },
+    {
+        "id": 14,
+        "question": {
+            "en": "Which African country was formerly known as Abyssinia?",
+            "ar": "أي دولة أفريقية كانت تعرف سابقاً باسم الحبشة؟",
+            "ku": "کام وڵاتی ئەفریقی پێشتر بە ئەبەشستان ناسرابوو؟"
+        },
+        "options": {
+            "en": ["Somalia", "Kenya", "Ethiopia", "Sudan"],
+            "ar": ["الصومال", "كينيا", "إثيوبيا", "السودان"],
+            "ku": ["سۆمالیا", "کینیا", "ئەتیۆپیا", "سودان"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Ethiopia was known as Abyssinia until the mid-20th century.",
+            "ar": "كانت إثيوبيا تعرف باسم الحبشة حتى منتصف القرن العشرين.",
+            "ku": "ئەتیۆپیا تا ناوەڕاستی سەدەی بیستەم بە ئەبەشستان ناسرابوو."
+        }
+    },
+    {
+        "id": 15,
+        "question": {
+            "en": "What is the longest mountain range in the world?",
+            "ar": "ما هي أطول سلسلة جبلية في العالم؟",
+            "ku": "درێژترین زنجیرە چیای جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Himalayas", "Rocky Mountains", "Andes", "Alps"],
+            "ar": ["الهملايا", "جبال روكي", "الأنديز", "الألب"],
+            "ku": ["هیمالایا", "چیاکانی ڕۆکی", "ئەندێز", "ئەڵپ"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The Andes stretch over 7,000 km along South America's western coast.",
+            "ar": "تمتد جبال الأنديز لأكثر من 7000 كم على طول الساحل الغربي لأمريكا الجنوبية.",
+            "ku": "چیاکانی ئەندێز زیاتر لە ٧٠٠٠ کم درێژن بە درێژایی کەناری ڕۆژاوای ئەمریکای باشوور."
+        }
+    },
+    {
+        "id": 16,
+        "question": {
+            "en": "Which strait separates Europe from Africa?",
+            "ar": "أي مضيق يفصل أوروبا عن أفريقيا؟",
+            "ku": "کام تەنگە ئەورووپا لە ئەفریقا جیا دەکاتەوە؟"
+        },
+        "options": {
+            "en": ["Bering Strait", "Strait of Gibraltar", "Bosphorus Strait", "Strait of Hormuz"],
+            "ar": ["مضيق بيرنغ", "مضيق جبل طارق", "مضيق البوسفور", "مضيق هرمز"],
+            "ku": ["تەنگەی بێرینگ", "تەنگەی جبرالتار", "تەنگەی بۆسفۆر", "تەنگەی هۆرموز"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea.",
+            "ar": "يربط مضيق جبل طارق المحيط الأطلسي بالبحر الأبيض المتوسط.",
+            "ku": "تەنگەی جبرالتار ئۆقیانووسی ئاتلانتیک بە دەریای سپی ناوەڕاست دەبەستێتەوە."
+        }
+    },
+    {
+        "id": 17,
+        "question": {
+            "en": "Which city is located on two continents?",
+            "ar": "أي مدينة تقع على قارتين؟",
+            "ku": "کام شار لەسەر دوو کیشوەر دانراوە؟"
+        },
+        "options": {
+            "en": ["Cairo", "Moscow", "Istanbul", "Dubai"],
+            "ar": ["القاهرة", "موسكو", "إسطنبول", "دبي"],
+            "ku": ["قاهیرە", "مۆسکۆ", "ئەستەنبوڵ", "دوبەی"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Istanbul straddles both Europe and Asia, separated by the Bosphorus strait.",
+            "ar": "تقع إسطنبول على أوروبا وآسيا، مفصولة بمضيق البوسفور.",
+            "ku": "ئەستەنبوڵ لەسەر ئەورووپا و ئاسیا دانراوە و بە تەنگەی بۆسفۆر جیاکراونەتەوە."
+        }
+    },
+    {
+        "id": 18,
+        "question": {
+            "en": "What is the largest coral reef system in the world?",
+            "ar": "ما هو أكبر نظام للشعاب المرجانية في العالم؟",
+            "ku": "گەورەترین سیستەمی مەرجانی جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Red Sea Coral Reef", "Great Barrier Reef", "Belize Barrier Reef", "New Caledonia Barrier Reef"],
+            "ar": ["الشعاب المرجانية للبحر الأحمر", "الحاجز المرجاني العظيم", "حاجز بليز المرجاني", "حاجز كاليدونيا الجديدة المرجاني"],
+            "ku": ["مەرجانەکانی دەریای سوور", "مەرجانی گریت بارییر", "مەرجانی بێلیز", "مەرجانی کالیدۆنیای نوێ"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Great Barrier Reef off Australia's coast is visible from space.",
+            "ar": "يمكن رؤية الحاجز المرجاني العظيم قبالة ساحل أستراليا من الفضاء.",
+            "ku": "مەرجانی گریت بارییر لە کەناری ئوسترالیا لە ئاسمانەوە دیارە."
+        }
+    },
+    {
+        "id": 19,
+        "question": {
+            "en": "Which country has the most time zones?",
+            "ar": "أي دولة لديها أكثر المناطق الزمنية؟",
+            "ku": "کام وڵات زۆرترین کاتی ناوچەیی هەیە؟"
+        },
+        "options": {
+            "en": ["USA", "Russia", "France", "China"],
+            "ar": ["الولايات المتحدة", "روسيا", "فرنسا", "الصين"],
+            "ku": ["ئەمریکا", "ڕووسیا", "فەڕەنسا", "چین"]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "France has 12 time zones due to its overseas territories.",
+            "ar": "لدى فرنسا 12 منطقة زمنية بسبب أراضيها في الخارج.",
+            "ku": "فەڕەنسا ١٢ کاتی ناوچەیی هەیە بەهۆی هەرێمە دەرەکییەکانییەوە."
+        }
+    },
+    {
+        "id": 20,
+        "question": {
+            "en": "Which South American country does not border Brazil?",
+            "ar": "أي دولة في أمريكا الجنوبية لا تحد البرازيل؟",
+            "ku": "کام وڵاتی ئەمریکای باشوور سنووری لەگەڵ بەڕازیل نییە؟"
+        },
+        "options": {
+            "en": ["Argentina", "Chile", "Peru", "Colombia"],
+            "ar": ["الأرجنتين", "تشيلي", "بيرو", "كولومبيا"],
+            "ku": ["ئەرژەنتین", "چیلی", "پیرۆ", "کۆلۆمبیا"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Chile and Ecuador are the only South American countries that don't share a border with Brazil.",
+            "ar": "تشيلي والإكوادور هما الدولتان الوحيدتان في أمريكا الجنوبية اللتان لا تشتركان في حدود مع البرازيل.",
+            "ku": "چیلی و ئیکوادۆر تەنها دوو وڵاتی ئەمریکای باشوورن کە سنووریان لەگەڵ بەڕازیل نییە."
+        }
+    },
+    {
+        "id": 21,
+        "question": {
+            "en": "What is the largest lake in Africa?",
+            "ar": "ما هي أكبر بحيرة في أفريقيا؟",
+            "ku": "گەورەترین دەریاچەی ئەفریقا کامەیە؟"
+        },
+        "options": {
+            "en": ["Lake Tanganyika", "Lake Victoria", "Lake Malawi", "Lake Chad"],
+            "ar": ["بحيرة تنجانيقا", "بحيرة فيكتوريا", "بحيرة ملاوي", "بحيرة تشاد"],
+            "ku": ["دەریاچەی تانگانییکا", "دەریاچەی ڤیکتۆریا", "دەریاچەی مالاوی", "دەریاچەی چاد"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Lake Victoria is Africa's largest lake and the world's second-largest freshwater lake.",
+            "ar": "بحيرة فيكتوريا هي أكبر بحيرة في أفريقيا وثاني أكبر بحيرة للمياه العذبة في العالم.",
+            "ku": "دەریاچەی ڤیکتۆریا گەورەترین دەریاچەی ئەفریقایە و دووەم گەورەترین دەریاچەی ئاوی شیرینی جیهانە."
+        }
+    },
+    {
+        "id": 22,
+        "question": {
+            "en": "Which European country is shaped like a boot?",
+            "ar": "أي دولة أوروبية على شكل حذاء؟",
+            "ku": "کام وڵاتی ئەورووپی شێوەی پێڵاوی هەیە؟"
+        },
+        "options": {
+            "en": ["Greece", "Spain", "Italy", "Portugal"],
+            "ar": ["اليونان", "إسبانيا", "إيطاليا", "البرتغال"],
+            "ku": ["یۆنان", "ئیسپانیا", "ئیتاڵیا", "پورتوگال"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Italy's distinctive boot shape extends into the Mediterranean Sea.",
+            "ar": "يمتد شكل الحذاء المميز لإيطاليا إلى البحر الأبيض المتوسط.",
+            "ku": "شێوە تایبەتی پێڵاوی ئیتاڵیا درێژ دەبێتەوە بۆ ناو دەریای سپی ناوەڕاست."
+        }
+    },
+    {
+        "id": 23,
+        "question": {
+            "en": "What is the driest place on Earth?",
+            "ar": "ما هو أكثر الأماكن جفافاً على الأرض؟",
+            "ku": "وشکترین شوێنی سەر زەوی کوێیە؟"
+        },
+        "options": {
+            "en": ["Sahara Desert", "Atacama Desert", "Death Valley", "Gobi Desert"],
+            "ar": ["الصحراء الكبرى", "صحراء أتاكاما", "وادي الموت", "صحراء غوبي"],
+            "ku": ["بیابانی سەحارا", "بیابانی ئاتاکاما", "دۆڵی مەرگ", "بیابانی گۆبی"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "The Atacama Desert in Chile receives less than 1mm of rain per year.",
+            "ar": "تتلقى صحراء أتاكاما في تشيلي أقل من 1 ملم من الأمطار سنوياً.",
+            "ku": "بیابانی ئاتاکاما لە چیلی کەمتر لە ١ میلیمەتر باران لە ساڵێکدا وەردەگرێت."
+        }
+    },
+    {
+        "id": 24,
+        "question": {
+            "en": "Which sea has no coastline?",
+            "ar": "أي بحر ليس له ساحل؟",
+            "ku": "کام دەریا کەنارووباری نییە؟"
+        },
+        "options": {
+            "en": ["Dead Sea", "Red Sea", "Sargasso Sea", "Black Sea"],
+            "ar": ["البحر الميت", "البحر الأحمر", "بحر سرقوسة", "البحر الأسود"],
+            "ku": ["دەریای مردوو", "دەریای سوور", "دەریای سارگاسۆ", "دەریای ڕەش"]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "The Sargasso Sea is bounded by ocean currents rather than land.",
+            "ar": "بحر سرقوسة محدد بتيارات المحيط بدلاً من اليابسة.",
+            "ku": "دەریای سارگاسۆ بە ڕەوتی ئۆقیانووس سنوور دراوە نەک بە وشکانی."
+        }
+    },
+    {
+        "id": 25,
+        "question": {
+            "en": "Which volcano destroyed the ancient city of Pompeii?",
+            "ar": "أي بركان دمر مدينة بومبي القديمة؟",
+            "ku": "کام گڕکان شاری کۆنی پۆمپیی وێران کرد؟"
+        },
+        "options": {
+            "en": ["Mount Etna", "Mount Vesuvius", "Krakatoa", "Mount Fuji"],
+            "ar": ["جبل إتنا", "جبل فيزوف", "كراكاتوا", "جبل فوجي"],
+            "ku": ["چیای ئێتنا", "چیای ڤێزوڤیۆس", "کراکاتۆا", "چیای فوجی"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Mount Vesuvius erupted in 79 AD, burying Pompeii under volcanic ash.",
+            "ar": "ثار جبل فيزوف في عام 79 م، ودفن بومبي تحت الرماد البركاني.",
+            "ku": "چیای ڤێزوڤیۆس لە ساڵی ٧٩ زایینیدا تەقیەوە و پۆمپیی لە ژێر خۆڵەمێشی گڕکانیدا نێژرا."
+        }
+    },
+    {
+        "id": 26,
+        "question": {
+            "en": "What is the highest waterfall in the world?",
+            "ar": "ما هو أعلى شلال في العالم؟",
+            "ku": "بەرزترین شەقامی جیهان کامەیە؟"
+        },
+        "options": {
+            "en": ["Niagara Falls", "Victoria Falls", "Angel Falls", "Iguazu Falls"],
+            "ar": ["شلالات نياجرا", "شلالات فيكتوريا", "شلالات أنجيل", "شلالات إيجوازو"],
+            "ku": ["شەقامی نیاگارا", "شەقامی ڤیکتۆریا", "شەقامی ئەنجێل", "شەقامی ئیگواسو"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Angel Falls in Venezuela has a height of 979 meters.",
+            "ar": "يبلغ ارتفاع شلالات أنجيل في فنزويلا 979 متراً.",
+            "ku": "شەقامی ئەنجێل لە ڤێنزوێلا بەرزاییەکەی ٩٧٩ مەترە."
+        }
+    },
+    {
+        "id": 27,
+        "question": {
+            "en": "Which country is known as the 'Land of a Thousand Lakes'?",
+            "ar": "أي بلد يعرف بـ 'أرض الألف بحيرة'؟",
+            "ku": "کام وڵات بە 'وڵاتی هەزار دەریاچە' ناسراوە؟"
+        },
+        "options": {
+            "en": ["Sweden", "Norway", "Finland", "Canada"],
+            "ar": ["السويد", "النرويج", "فنلندا", "كندا"],
+            "ku": ["سوید", "نۆرویژ", "فینلاند", "کەنەدا"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Finland has approximately 188,000 lakes.",
+            "ar": "تمتلك فنلندا حوالي 188,000 بحيرة.",
+            "ku": "فینلاند نزیکەی ١٨٨,٠٠٠ دەریاچەی هەیە."
+        }
+    },
+    {
+        "id": 28,
+        "question": {
+            "en": "Which capital city is the highest above sea level?",
+            "ar": "أي عاصمة هي الأعلى فوق مستوى سطح البحر؟",
+            "ku": "کام پایتەخت لە بەرزترین ئاست لە ئاستی دەریاوە دانراوە؟"
+        },
+        "options": {
+            "en": ["Quito", "La Paz", "Bogotá", "Kathmandu"],
+            "ar": ["كيتو", "لاباز", "بوغوتا", "كاتماندو"],
+            "ku": ["کیتۆ", "لاپاز", "بۆگۆتا", "کاتماندو"]
+        },
+        "correct_answer": "B",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "La Paz, Bolivia sits at 3,650 meters above sea level.",
+            "ar": "تقع لاباز، بوليفيا على ارتفاع 3,650 متراً فوق مستوى سطح البحر.",
+            "ku": "لاپاز، بۆلیڤیا لە بەرزایی ٣,٦٥٠ مەتر لە ئاستی دەریاوە دانراوە."
+        }
+    },
+    {
+        "id": 29,
+        "question": {
+            "en": "What percentage of Earth's surface is covered by water?",
+            "ar": "ما هي نسبة سطح الأرض المغطاة بالماء؟",
+            "ku": "چەند لە سەدی ڕووی زەوی بە ئاو داپۆشراوە؟"
+        },
+        "options": {
+            "en": ["50%", "61%", "71%", "81%"],
+            "ar": ["50%", "61%", "71%", "81%"],
+            "ku": ["٥٠٪", "٦١٪", "٧١٪", "٨١٪"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Approximately 71% of Earth's surface is covered by oceans.",
+            "ar": "حوالي 71% من سطح الأرض مغطى بالمحيطات.",
+            "ku": "نزیکەی ٧١٪ی ڕووی زەوی بە ئۆقیانووسەکان داپۆشراوە."
+        }
+    },
+    {
+        "id": 30,
+        "question": {
+            "en": "Which country has the longest coastline in the world?",
+            "ar": "أي دولة لديها أطول خط ساحلي في العالم؟",
+            "ku": "کام وڵات درێژترین کەنارووباری لە جیهاندا هەیە؟"
+        },
+        "options": {
+            "en": ["Australia", "Russia", "Canada", "Indonesia"],
+            "ar": ["أستراليا", "روسيا", "كندا", "إندونيسيا"],
+            "ku": ["ئوسترالیا", "ڕووسیا", "کەنەدا", "ئیندۆنیزیا"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Canada has over 202,080 kilometers of coastline, the longest in the world.",
+            "ar": "تمتلك كندا أكثر من 202,080 كيلومتر من السواحل، الأطول في العالم.",
+            "ku": "کەنەدا زیاتر لە ٢٠٢,٠٨٠ کیلۆمەتر کەنارووباری هەیە، درێژترین لە جیهاندا."
+        }
+    }
+]

@@ -1,0 +1,64 @@
+name: xezani
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+  agora_rtc_engine: ^6.3.0 
+  permission_handler: ^11.0.0
+  # 🔥 Firebase & Auth
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.5.0
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^6.1.1 
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+  flutter_lints: ^3.0.0 # Standard for SDK 3.10+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/logo.png # Ensure this is declared!
+    - assets/logo1.png # Ensure this is declared!
+# --- ICON CONFIGURATION ---
+# --- ICON CONFIGURATION ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo1.png"
+  
+  # Adaptive Icon Settings (Android 8.0+)
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/logo1.png"
+  
+  # THIS FIXES THE ZOOM: Adds % padding to the foreground
+  # Try 16 first; if it's still too big, try 20 or 25
+  adaptive_icon_foreground_inset: 4  
+# --- SPLASH SCREEN CONFIGURATION (Commented out) ---
+# flutter_native_splash:
+#   color: "#bbbbbb"
+#   image: assets/logo1.png
+#   android_12:
+#     image: assets/logo1.png
+#     color: "#dddddd"
+#     icon_background_color: "#ffffff"
+#   android: true
+#   ios: true
+#   fullscreen: true

@@ -1,0 +1,674 @@
+[
+    {
+        "id": 11,
+        "question": {
+            "en": "What is the largest organ in the human body?",
+            "ar": "ما هو أكبر عضو في جسم الإنسان؟",
+            "ku": "گەورەترین ئەندامی لەشی مرۆڤ چییە؟"
+        },
+        "options": {
+            "en": ["Heart", "Liver", "Skin", "Brain"],
+            "ar": ["القلب", "الكبد", "الجلد", "الدماغ"],
+            "ku": ["دڵ", "جگەر", "پێست", "مێشک"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The skin is the largest organ, covering the entire body.",
+            "ar": "الجلد هو أكبر عضو، يغطي الجسم بأكمله.",
+            "ku": "پێست گەورەترین ئەندامە و تەواوی لەش دادەپۆشێت."
+        }
+    },
+    {
+        "id": 12,
+        "question": {
+            "en": "How many bones does an adult human have?",
+            "ar": "كم عدد العظام في جسم الإنسان البالغ؟",
+            "ku": "مرۆڤی گەورە چەند ئێسکی هەیە؟"
+        },
+        "options": {
+            "en": ["186", "206", "226", "256"],
+            "ar": ["١٨٦", "٢٠٦", "٢٢٦", "٢٥٦"],
+            "ku": ["١٨٦", "٢٠٦", "٢٢٦", "٢٥٦"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "An adult human skeleton has 206 bones.",
+            "ar": "يحتوي الهيكل العظمي للإنسان البالغ على 206 عظمة.",
+            "ku": "لەشی مرۆڤی گەورە ٢٠٦ ئێسکی هەیە."
+        }
+    },
+    {
+        "id": 13,
+        "question": {
+            "en": "What is the process by which plants make their food?",
+            "ar": "ما هي العملية التي تصنع بها النباتات طعامها؟",
+            "ku": "ئەو پرۆسەیەی ڕووەکەکان خواردنیان پێ دروست دەکەن چییە؟"
+        },
+        "options": {
+            "en": ["Respiration", "Photosynthesis", "Digestion", "Fermentation"],
+            "ar": ["التنفس", "التمثيل الضوئي", "الهضم", "التخمر"],
+            "ku": ["هەناسەدان", "ڕۆشنەپێکهاتن", "هەرسکردن", "هەڵکشان"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Photosynthesis is the process where plants use sunlight to convert CO2 and water into glucose.",
+            "ar": "التمثيل الضوئي هو العملية التي تستخدم فيها النباتات ضوء الشمس لتحويل CO2 والماء إلى جلوكوز.",
+            "ku": "ڕۆشنەپێکهاتن ئەو پرۆسەیەیە کە ڕووەکەکان ڕووناکی خۆر بەکاردێنن بۆ گۆڕینی CO2 و ئاو بۆ گلوکۆز."
+        }
+    },
+    {
+        "id": 14,
+        "question": {
+            "en": "What is the center of an atom called?",
+            "ar": "ماذا يسمى مركز الذرة؟",
+            "ku": "ناوەڕاستی گەرد بە چی دەوترێت؟"
+        },
+        "options": {
+            "en": ["Electron", "Proton", "Nucleus", "Neutron"],
+            "ar": ["الإلكترون", "البروتون", "النواة", "النيوترون"],
+            "ku": ["ئێلێکترۆن", "پرۆتۆن", "ناوک", "نیوترۆن"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The nucleus is the central part of an atom containing protons and neutrons.",
+            "ar": "النواة هي الجزء المركزي من الذرة الذي يحتوي على البروتونات والنيوترونات.",
+            "ku": "ناوک بەشی ناوەڕاستی گەردە کە پرۆتۆن و نیوترۆنی تێدایە."
+        }
+    },
+    {
+        "id": 15,
+        "question": {
+            "en": "What is the boiling point of water at sea level?",
+            "ar": "ما هي درجة غليان الماء عند مستوى سطح البحر؟",
+            "ku": "خاڵی کوڵانی ئاو لە ئاستی دەریادا چەندە؟"
+        },
+        "options": {
+            "en": ["90°C", "100°C", "110°C", "120°C"],
+            "ar": ["٩٠ درجة مئوية", "١٠٠ درجة مئوية", "١١٠ درجة مئوية", "١٢٠ درجة مئوية"],
+            "ku": ["٩٠ پلەی سێلسیۆس", "١٠٠ پلەی سێلسیۆس", "١١٠ پلەی سێلسیۆس", "١٢٠ پلەی سێلسیۆس"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Water boils at 100 degrees Celsius at standard atmospheric pressure.",
+            "ar": "يغلي الماء عند 100 درجة مئوية عند الضغط الجوي القياسي.",
+            "ku": "ئاو لە ١٠٠ پلەی سێلسیۆس دەکوڵێت لە پەستانی ئاسایی کەشوهەوادا."
+        }
+    },
+    {
+        "id": 16,
+        "question": {
+            "en": "Which planet is known as the Red Planet?",
+            "ar": "أي كوكب يعرف بالكوكب الأحمر؟",
+            "ku": "کام هەسار بە هەساری سوور ناسراوە؟"
+        },
+        "options": {
+            "en": ["Venus", "Jupiter", "Mars", "Saturn"],
+            "ar": ["الزهرة", "المشتري", "المريخ", "زحل"],
+            "ku": ["زوهڕە", "مووشتەری", "مەریخ", "زوحەل"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Mars appears red due to iron oxide on its surface.",
+            "ar": "يظهر المريخ باللون الأحمر بسبب أكسيد الحديد على سطحه.",
+            "ku": "مەریخ سوور دیارە بەهۆی ئۆکسیدی ئاسن لەسەر ڕووکاری."
+        }
+    },
+    {
+        "id": 17,
+        "question": {
+            "en": "What is the chemical symbol for gold?",
+            "ar": "ما هو الرمز الكيميائي للذهب؟",
+            "ku": "هێمای کیمیایی زێڕ چییە؟"
+        },
+        "options": {
+            "en": ["Go", "Au", "Gd", "Ag"],
+            "ar": ["Go", "Au", "Gd", "Ag"],
+            "ku": ["Go", "Au", "Gd", "Ag"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Au comes from the Latin word 'aurum' meaning gold.",
+            "ar": "Au يأتي من الكلمة اللاتينية 'aurum' التي تعني الذهب.",
+            "ku": "Au لە وشەی لاتینی 'aurum' دێت کە بە واتای زێڕ دێت."
+        }
+    },
+    {
+        "id": 18,
+        "question": {
+            "en": "How many planets are in our solar system?",
+            "ar": "كم عدد الكواكب في نظامنا الشمسي؟",
+            "ku": "چەند هەسار لە کۆمەڵەی خۆرماندا هەیە؟"
+        },
+        "options": {
+            "en": ["7", "8", "9", "10"],
+            "ar": ["٧", "٨", "٩", "١٠"],
+            "ku": ["٧", "٨", "٩", "١٠"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "There are 8 planets since Pluto was reclassified as a dwarf planet in 2006.",
+            "ar": "يوجد 8 كواكب منذ إعادة تصنيف بلوتو ككوكب قزم في عام 2006.",
+            "ku": "٨ هەسار هەیە لەوەتەی پلوتۆ لە ساڵی ٢٠٠٦ وەک هەساری گەورە پۆلێن کرایەوە."
+        }
+    },
+    {
+        "id": 19,
+        "question": {
+            "en": "What force keeps us on the ground?",
+            "ar": "ما هي القوة التي تبقينا على الأرض؟",
+            "ku": "کام هێز ئێمە لەسەر زەوی ڕادەگرێت؟"
+        },
+        "options": {
+            "en": ["Magnetism", "Gravity", "Friction", "Electricity"],
+            "ar": ["المغناطيسية", "الجاذبية", "الاحتكاك", "الكهرباء"],
+            "ku": ["مەگناتیسی", "کێشکردن", "سووڕان", "کارەبا"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Gravity is the force that attracts objects toward the Earth.",
+            "ar": "الجاذبية هي القوة التي تجذب الأجسام نحو الأرض.",
+            "ku": "کێشکردن ئەو هێزەیە کە شتەکان بەرەو زەوی ڕادەکێشێت."
+        }
+    },
+    {
+        "id": 20,
+        "question": {
+            "en": "What is the smallest unit of life?",
+            "ar": "ما هي أصغر وحدة للحياة؟",
+            "ku": "بچووکترین یەکەی ژیان چییە؟"
+        },
+        "options": {
+            "en": ["Atom", "Cell", "Molecule", "Tissue"],
+            "ar": ["الذرة", "الخلية", "الجزيء", "النسيج"],
+            "ku": ["گەرد", "خانە", "مۆلیکول", "شانە"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The cell is the basic structural and functional unit of all living organisms.",
+            "ar": "الخلية هي الوحدة البنيوية والوظيفية الأساسية لجميع الكائنات الحية.",
+            "ku": "خانە یەکەی بنەڕەتی پێکهاتە و کاری هەموو بوونەوەرە زیندووەکانە."
+        }
+    },
+    {
+        "id": 21,
+        "question": {
+            "en": "What is the largest planet in our solar system?",
+            "ar": "ما هو أكبر كوكب في نظامنا الشمسي؟",
+            "ku": "گەورەترین هەسار لە کۆمەڵەی خۆرماندا کامەیە؟"
+        },
+        "options": {
+            "en": ["Saturn", "Jupiter", "Neptune", "Uranus"],
+            "ar": ["زحل", "المشتري", "نبتون", "أورانوس"],
+            "ku": ["زوحەل", "مووشتەری", "نێپتوون", "ئوورانۆس"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Jupiter is more than twice as massive as all other planets combined.",
+            "ar": "المشتري أكبر من ضعف كتلة جميع الكواكب الأخرى مجتمعة.",
+            "ku": "مووشتەری دوو قات لە هەموو هەسارەکانی تر گەورەترە."
+        }
+    },
+    {
+        "id": 22,
+        "question": {
+            "en": "What do bees collect from flowers?",
+            "ar": "ماذا يجمع النحل من الزهور؟",
+            "ku": "هەنگ چی لە گوڵەکان کۆدەکاتەوە؟"
+        },
+        "options": {
+            "en": ["Water", "Nectar", "Oxygen", "Soil"],
+            "ar": ["الماء", "الرحيق", "الأكسجين", "التربة"],
+            "ku": ["ئاو", "شەهد", "ئۆکسجین", "خۆڵ"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Bees collect nectar from flowers to make honey.",
+            "ar": "يجمع النحل الرحيق من الزهور لصنع العسل.",
+            "ku": "هەنگ شەهد لە گوڵەکان کۆدەکاتەوە بۆ دروستکردنی هەنگوین."
+        }
+    },
+    {
+        "id": 23,
+        "question": {
+            "en": "What is DNA short for?",
+            "ar": "ماذا يعني اختصار DNA؟",
+            "ku": "DNA کورتکراوەی چییە؟"
+        },
+        "options": {
+            "en": ["Deoxyribonucleic Acid", "Diribonucleic Acid", "Dual Nuclear Acid", "Dynamic Nucleic Acid"],
+            "ar": ["حمض الديوكسي ريبونوكليك", "حمض ديريبونوكليك", "حمض نووي مزدوج", "حمض نووي ديناميكي"],
+            "ku": ["دی ئۆکسی ڕایبۆنیوکلێیک ئاسید", "دایڕیبۆنیوکلێیک ئاسید", "دووانە ناوکی ئاسید", "داینامیک نیوکلێیک ئاسید"]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "DNA carries genetic information in all living organisms.",
+            "ar": "يحمل الحمض النووي المعلومات الوراثية في جميع الكائنات الحية.",
+            "ku": "DNA زانیاری کۆدی ژێنەتیکی لە هەموو زیندەوەرەکاندا هەڵدەگرێت."
+        }
+    },
+    {
+        "id": 24,
+        "question": {
+            "en": "What gas do humans exhale?",
+            "ar": "ما هو الغاز الذي يزفره البشر؟",
+            "ku": "مرۆڤ کام گاز دەردەکات؟"
+        },
+        "options": {
+            "en": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+            "ar": ["الأكسجين", "النيتروجين", "ثاني أكسيد الكربون", "الهيدروجين"],
+            "ku": ["ئۆکسجین", "نایترۆجین", "دوانۆکسیدی کاربۆن", "هایدرۆجین"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Humans breathe in oxygen and exhale carbon dioxide.",
+            "ar": "يستنشق البشر الأكسجين ويزفرون ثاني أكسيد الكربون.",
+            "ku": "مرۆڤ ئۆکسجین هەڵدەمژێت و دوانۆکسیدی کاربۆن دەردەکات."
+        }
+    },
+    {
+        "id": 25,
+        "question": {
+            "en": "What is the freezing point of water?",
+            "ar": "ما هي درجة تجمد الماء؟",
+            "ku": "خاڵی بەستنی ئاو چەندە؟"
+        },
+        "options": {
+            "en": ["-10°C", "0°C", "10°C", "32°C"],
+            "ar": ["-١٠ درجة مئوية", "٠ درجة مئوية", "١٠ درجة مئوية", "٣٢ درجة مئوية"],
+            "ku": ["-١٠ پلەی سێلسیۆس", "٠ پلەی سێلسیۆس", "١٠ پلەی سێلسیۆس", "٣٢ پلەی سێلسیۆس"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Water freezes at 0 degrees Celsius or 32 degrees Fahrenheit.",
+            "ar": "يتجمد الماء عند 0 درجة مئوية أو 32 درجة فهرنهايت.",
+            "ku": "ئاو لە ٠ پلەی سێلسیۆس یان ٣٢ پلەی فارنهایت دەبەستێتەوە."
+        }
+    },
+    {
+        "id": 26,
+        "question": {
+            "en": "Which part of the plant conducts photosynthesis?",
+            "ar": "أي جزء من النبات يقوم بعملية التمثيل الضوئي؟",
+            "ku": "کام بەشی ڕووەک پرۆسەی ڕۆشنەپێکهاتن ئەنجام دەدات؟"
+        },
+        "options": {
+            "en": ["Root", "Stem", "Leaf", "Flower"],
+            "ar": ["الجذر", "الساق", "الورقة", "الزهرة"],
+            "ku": ["ڕەگ", "قەد", "گەڵا", "گوڵ"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Leaves contain chlorophyll which enables photosynthesis.",
+            "ar": "تحتوي الأوراق على الكلوروفيل الذي يمكّن التمثيل الضوئي.",
+            "ku": "گەڵاکان کلۆرۆفیلیان تێدایە کە ڕۆشنەپێکهاتن چالاک دەکات."
+        }
+    },
+    {
+        "id": 27,
+        "question": {
+            "en": "What is the study of earthquakes called?",
+            "ar": "ماذا يسمى علم دراسة الزلازل؟",
+            "ku": "زانستی خوێندنەوەی بوومەلەرزە بە چی دەوترێت؟"
+        },
+        "options": {
+            "en": ["Meteorology", "Seismology", "Geology", "Volcanology"],
+            "ar": ["علم الأرصاد الجوية", "علم الزلازل", "علم الجيولوجيا", "علم البراكين"],
+            "ku": ["کەشناسی", "بوومەلەرزەناسی", "زەویناسی", "گڕکانناسی"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Seismology is the scientific study of earthquakes and the propagation of elastic waves.",
+            "ar": "علم الزلازل هو الدراسة العلمية للزلازل وانتشار الموجات المرنة.",
+            "ku": "بوومەلەرزەناسی خوێندنەوەی زانستی بوومەلەرزە و بڵاوبوونەوەی شەپۆلە ئێلاستیکییەکانە."
+        }
+    },
+    {
+        "id": 28,
+        "question": {
+            "en": "What is the nearest star to Earth?",
+            "ar": "ما هو أقرب نجم إلى الأرض؟",
+            "ku": "نزیکترین ئەستێرە لە زەوی کامەیە؟"
+        },
+        "options": {
+            "en": ["Alpha Centauri", "Sirius", "The Sun", "Polaris"],
+            "ar": ["ألفا سنتوري", "الشعرى اليمانية", "الشمس", "نجم الشمال"],
+            "ku": ["ئەلفا سێنتاوری", "سیریوس", "خۆر", "پۆلاریس"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Sun is our closest star, about 93 million miles away.",
+            "ar": "الشمس هي أقرب نجم لنا، على بعد حوالي 93 مليون ميل.",
+            "ku": "خۆر نزیکترین ئەستێرەمانە، نزیکەی ٩٣ ملیۆن میل دوورە."
+        }
+    },
+    {
+        "id": 29,
+        "question": {
+            "en": "Which vitamin is produced when skin is exposed to sunlight?",
+            "ar": "أي فيتامين يتم إنتاجه عندما يتعرض الجلد لأشعة الشمس؟",
+            "ku": "کام ڤیتامین بەرهەم دێت کاتێک پێست بەرکەوتنی تیشکی خۆر دەبێت؟"
+        },
+        "options": {
+            "en": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin E"],
+            "ar": ["فيتامين A", "فيتامين C", "فيتامين D", "فيتامين E"],
+            "ku": ["ڤیتامین A", "ڤیتامین C", "ڤیتامین D", "ڤیتامین E"]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The body produces Vitamin D when exposed to UV rays from the sun.",
+            "ar": "ينتج الجسم فيتامين D عند التعرض للأشعة فوق البنفسجية من الشمس.",
+            "ku": "لەش ڤیتامین D بەرهەم دەهێنێت کاتێک تیشکی ئەڵتراڤایۆلێت لە خۆر دەبینێت."
+        }
+    },
+    {
+        "id": 30,
+        "question": {
+            "en": "What is the largest mammal on Earth?",
+            "ar": "ما هو أكبر حيوان ثديي على الأرض؟",
+            "ku": "گەورەترین شیردەر لەسەر زەوی کامەیە؟"
+        },
+        "options": {
+            "en": ["African Elephant", "Blue Whale", "Giraffe", "Polar Bear"],
+            "ar": ["الفيل الأفريقي", "الحوت الأزرق", "الزرافة", "الدب القطبي"],
+            "ku": ["فیلی ئەفریقی", "نەهەنگی شین", "زەڕافە", "ورچی سپی"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The blue whale can grow up to 100 feet long and weigh 200 tons.",
+            "ar": "يمكن أن ينمو الحوت الأزرق إلى 100 قدم ويزن 200 طن.",
+            "ku": "نەهەنگی شین دەتوانێت تا ١٠٠ پێ درێژی بێت و کێشی ٢٠٠ تۆن بێت."
+        }
+    },
+    {
+        "id": 31,
+        "question": {
+            "en": "How many teeth does an adult human typically have?",
+            "ar": "كم عدد الأسنان التي يمتلكها الإنسان البالغ عادةً؟",
+            "ku": "مرۆڤی گەورە بە ئاسایی چەند ددانی هەیە؟"
+        },
+        "options": {
+            "en": ["28", "30", "32", "34"],
+            "ar": ["٢٨", "٣٠", "٣٢", "٣٤"],
+            "ku": ["٢٨", "٣٠", "٣٢", "٣٤"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Adults have 32 teeth including 4 wisdom teeth.",
+            "ar": "يمتلك البالغون 32 سناً بما في ذلك 4 أضراس عقل.",
+            "ku": "گەورەکان ٣٢ ددانیان هەیە لەوانە ٤ ددانی عەقڵ."
+        }
+    },
+    {
+        "id": 32,
+        "question": {
+            "en": "What is the smallest planet in our solar system?",
+            "ar": "ما هو أصغر كوكب في نظامنا الشمسي؟",
+            "ku": "بچووکترین هەسار لە کۆمەڵەی خۆرماندا کامەیە؟"
+        },
+        "options": {
+            "en": ["Mercury", "Mars", "Venus", "Pluto"],
+            "ar": ["عطارد", "المريخ", "الزهرة", "بلوتو"],
+            "ku": ["عەتارد", "مەریخ", "زوهڕە", "پلوتۆ"]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Mercury is the smallest planet, only slightly larger than Earth's Moon.",
+            "ar": "عطارد هو أصغر كوكب، أكبر قليلاً من قمر الأرض.",
+            "ku": "عەتارد بچووکترین هەسارە، تەنها کەمێک لە مانگی زەوی گەورەترە."
+        }
+    },
+    {
+        "id": 1,
+        "question": {
+            "en": "What gas do plants absorb from the atmosphere?",
+            "ar": "ما هو الغاز الذي تمتصه النباتات من الغلاف الجوي؟",
+            "ku": "ڕووەکەکان کام گاز لە هەوا وەردەگرن؟"
+        },
+        "options": {
+            "en": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+            "ar": ["الأكسجين", "النيتروجين", "ثاني أكسيد الكربون", "الهيدروجين"],
+            "ku": ["ئۆکسجین", "نایترۆجین", "دوانۆکسیدی کاربۆن", "هایدرۆجین"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Plants absorb Carbon Dioxide for photosynthesis.",
+            "ar": "تمتص النباتات ثاني أكسيد الكربون لعملية التمثيل الضوئي.",
+            "ku": "ڕووەکەکان دوانۆکسیدی کاربۆن وەردەگرن بۆ کردارەی ڕۆشنەپێکهاتن."
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "en": "What is the chemical formula for water?",
+            "ar": "ما هي الصيغة الكيميائية للماء؟",
+            "ku": "هاوکێشەی کیمیایی ئاو چییە؟"
+        },
+        "options": {
+            "en": ["CO2", "H2O", "O2", "NaCl"],
+            "ar": ["CO2", "H2O", "O2", "NaCl"],
+            "ku": ["CO2", "H2O", "O2", "NaCl"]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Water consists of two hydrogen atoms and one oxygen atom.",
+            "ar": "يتكون الماء من ذرتي هيدروجين وذرة أكسجين واحدة.",
+            "ku": "ئاو لە دوو ئەتۆمی هایدرۆجین و یەک ئەتۆمی ئۆکسجین پێکهاتووە."
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "en": "Which planet is closest to the Sun?",
+            "ar": "أي كوكب هو الأقرب إلى الشمس؟",
+            "ku": "کام هەسارە لە هەمووان نزیکترە لە خۆر؟"
+        },
+        "options": {
+            "en": ["Venus", "Earth", "Mercury", "Mars"],
+            "ar": ["الزهرة", "الأرض", "عطارد", "المريخ"],
+            "ku": ["زوهڕە", "زەوی", "عەتارد", "مەریخ"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Mercury is the smallest and innermost planet in the Solar System.",
+            "ar": "عطارد هو أصغر كوكب والأقرب للشمس في النظام الشمسي.",
+            "ku": "عەتارد بچووکترین و نزیکترین هەسارەیە لە کۆمەڵەی خۆردا."
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "en": "What is the powerhouse of the cell?",
+            "ar": "ما هو مركز الطاقة في الخلية؟",
+            "ku": "سەرچاوەی وزەی خانە چییە؟"
+        },
+        "options": {
+            "en": ["Nucleus", "Mitochondria", "Ribosome", "Cytoplasm"],
+            "ar": ["النواة", "الميتوكوندريا", "الريبوسوم", "السيتوبلازم"],
+            "ku": ["ناوکی خانە", "میتۆکۆندریا", "ڕایبۆسۆم", "سایتۆپلازم"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Mitochondria generate most of the chemical energy needed to power the cell.",
+            "ar": "تولد الميتوكوندريا معظم الطاقة الكيميائية اللازمة لتشغيل الخلية.",
+            "ku": "میتۆکۆندریا زۆربەی وزەی کیمیایی پێویست بۆ خانە بەرهەم دەهێنێت."
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "en": "What is the speed of light?",
+            "ar": "ما هي سرعة الضوء؟",
+            "ku": "خێرایی ڕووناکی چەندە؟"
+        },
+        "options": {
+            "en": ["300,000 km/s", "150,000 km/s", "1,000 km/s", "Sound speed"],
+            "ar": ["300,000 كم/ث", "150,000 كم/ث", "1,000 كم/ث", "سرعة الصوت"],
+            "ku": ["٣٠٠،٠٠٠ کم/چرکە", "١٥٠،٠٠٠ کم/چرکە", "١،٠٠٠ کم/چرکە", "خێرایی دەنگ"]
+        },
+        "correct_answer": "A",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "Light travels at approximately 299,792 kilometers per second in a vacuum.",
+            "ar": "يسافر الضوء بسرعة تقارب 299,792 كيلومتر في الثانية في الفراغ.",
+            "ku": "ڕووناکی بە نزیکەیی ٢٩٩،٧٩٢ کیلۆمەتر لە چرکەیەکدا دەبڕێت لە بۆشاییدا."
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "en": "Which organ in the human body produces insulin?",
+            "ar": "أي عضو في جسم الإنسان ينتج الأنسولين؟",
+            "ku": "کام ئەندامی لەشی مرۆڤ ئەنسۆلین بەرهەم دەهێنێت؟"
+        },
+        "options": {
+            "en": ["Liver", "Pancreas", "Kidney", "Stomach"],
+            "ar": ["الكبد", "البنكرياس", "الكلية", "المعدة"],
+            "ku": ["جگەر", "پەنکریاس", "گورچیلە", "گەدە"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The pancreas produces insulin to regulate blood sugar levels.",
+            "ar": "ينتج البنكرياس الأنسولين لتنظيم مستويات السكر في الدم.",
+            "ku": "پەنکریاس ئەنسۆلین بەرهەم دەهێنێت بۆ ڕێکخستنی ئاستی شەکر لە خوێندا."
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "en": "What is the hardest natural substance on Earth?",
+            "ar": "ما هي أقسى مادة طبيعية على وجه الأرض؟",
+            "ku": "ڕەقترین ماددەی سروشتی لەسەر زەوی چییە؟"
+        },
+        "options": {
+            "en": ["Gold", "Iron", "Diamond", "Platinum"],
+            "ar": ["الذهب", "الحديد", "الماس", "البلاتين"],
+            "ku": ["زێڕ", "ئاسن", "ئەڵماس", "پلاتین"]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Diamond is the hardest known natural material.",
+            "ar": "الماس هو أقسى مادة طبيعية معروفة.",
+            "ku": "ئەڵماس ڕەقترین ماددەی سروشتی ناسراوە."
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "en": "Which blood type is known as the universal donor?",
+            "ar": "أي فصيلة دم تعرف بالمتبرع العام؟",
+            "ku": "کام جۆری خوێن بە بەخشەری گشتی ناسراوە؟"
+        },
+        "options": {
+            "en": ["Type A", "Type B", "Type AB", "Type O"],
+            "ar": ["فصيلة A", "فصيلة B", "فصيلة AB", "فصيلة O"],
+            "ku": ["جۆری A", "جۆری B", "جۆری AB", "جۆری O"]
+        },
+        "correct_answer": "D",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Type O negative blood can be given to patients of any blood type.",
+            "ar": "يمكن إعطاء دم O سلبي للمرضى من أي فصيلة دم.",
+            "ku": "خوێنی جۆری O نێگەتیڤ دەتوانرێت بدرێت بە نەخۆشی هەموو جۆرەکانی تری خوێن."
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "en": "What is the main gas found in the air we breathe?",
+            "ar": "ما هو الغاز الرئيسي الموجود في الهواء الذي نتنفسه؟",
+            "ku": "سەرەکیترین گاز لەو هەوایەی هەڵیدەمژین چییە؟"
+        },
+        "options": {
+            "en": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+            "ar": ["الأكسجين", "النيتروجين", "ثاني أكسيد الكربون", "الهيدروجين"],
+            "ku": ["ئۆکسجین", "نایترۆجین", "دوانۆکسیدی کاربۆن", "هایدرۆجین"]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "The air is approximately 78% Nitrogen and only 21% Oxygen.",
+            "ar": "يتكون الهواء من حوالي 78٪ نيتروجين و 21٪ فقط أكسجين.",
+            "ku": "هەوا نزیکەی ٧٨٪ نایترۆجینە و تەنها ٢١٪ ئۆکسجینە."
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "en": "How many hearts does an octopus have?",
+            "ar": "كم عدد قلوب الأخطبوط؟",
+            "ku": "ئەختەبووت چەند دڵی هەیە؟"
+        },
+        "options": {
+            "en": ["1", "2", "3", "4"],
+            "ar": ["١", "٢", "٣", "٤"],
+            "ku": ["١", "٢", "٣", "٤"]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": "An octopus has three hearts: two pump blood to the gills, one pumps it to the rest of the body.",
+            "ar": "للأخطبوط ثلاثة قلوب: اثنان يضخان الدم إلى الخياشيم، وواحد يضخه لبقية الجسم.",
+            "ku": "ئەختەبووت سێ دڵی هەیە: دووان خوێن بۆ ڕیشاڵەکان دەنێرن، و یەکێک بۆ باقی لەش."
+        }
+    }
+]

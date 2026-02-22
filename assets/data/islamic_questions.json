@@ -1,0 +1,2164 @@
+[
+    {
+        "id": 1,
+        "question": {
+            "en": "Who was the last Prophet in Islam?",
+            "ar": "من هو آخر الأنبياء في الإسلام؟",
+            "ku": "دوایین پێغەمبەر لە ئیسلامدا کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Musa",
+                "Prophet Isa",
+                "Prophet Muhammad (PBUH)",
+                "Prophet Ibrahim"
+            ],
+            "ar": [
+                "النبي موسى",
+                "النبي عيسى",
+                "النبي محمد (ص)",
+                "النبي إبراهيم"
+            ],
+            "ku": [
+                "پێغەمبەر موسا",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر محەمەد (د.خ)",
+                "پێغەمبەر ئیبراهیم"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Prophet Muhammad (PBUH) is the seal of the prophets.",
+            "ar": "النبي محمد (ص) هو خاتم الأنبياء.",
+            "ku": "پێغەمبەر محەمەد (د.خ) کۆتایی پێغەمبەرانە."
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "en": "Which Prophet built the Kaaba with his son?",
+            "ar": "أي نبي بنى الكعبة مع ابنه؟",
+            "ku": "کام پێغەمبەر کەعبەی لەگەڵ کوڕەکەی دروست کرد؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Nuh",
+                "Prophet Ibrahim",
+                "Prophet Yusuf",
+                "Prophet Adam"
+            ],
+            "ar": [
+                "النبي نوح",
+                "النبي إبراهيم",
+                "النبي يوسف",
+                "النبي آدم"
+            ],
+            "ku": [
+                "پێغەمبەر نوح",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر یوسف",
+                "پێغەمبەر ئادەم"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Prophet Ibrahim and his son Ismail built the Kaaba in Mecca.",
+            "ar": "بنى النبي إبراهيم وابنه إسماعيل الكعبة في مكة.",
+            "ku": "پێغەمبەر ئیبراهیم و ئیسماعیلی کوڕی کەعبەیان لە مەککە دروست کرد."
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "en": "Which Prophet was swallowed by a whale?",
+            "ar": "أي نبي ابتلعه الحوت؟",
+            "ku": "کام پێغەمبەر نەهەنگ قوتی دا؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Yunus (Jonah)",
+                "Prophet Musa",
+                "Prophet Isa",
+                "Prophet Lut"
+            ],
+            "ar": [
+                "النبي يونس",
+                "النبي موسى",
+                "النبي عيسى",
+                "النبي لوط"
+            ],
+            "ku": [
+                "پێغەمبەر یونس",
+                "پێغەمبەر موسا",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر لووت"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Prophet Yunus was swallowed by a whale and prayed to Allah for forgiveness.",
+            "ar": "ابتلع الحوت النبي يونس ودعا الله للمغفرة.",
+            "ku": "پێغەمبەر یونس نەهەنگ قوتی دا و دوعای لە خودا کرد بۆ لێخۆشبوون."
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "en": "Which Prophet could speak to animals?",
+            "ar": "أي نبي كان يستطيع التحدث مع الحيوانات؟",
+            "ku": "کام پێغەمبەر دەیتوانی قسە لەگەڵ ئاژەڵان بکات؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Dawud",
+                "Prophet Sulaiman (Solomon)",
+                "Prophet Yusuf",
+                "Prophet Muhammad"
+            ],
+            "ar": [
+                "النبي داود",
+                "النبي سليمان",
+                "النبي يوسف",
+                "النبي محمد"
+            ],
+            "ku": [
+                "پێغەمبەر داوود",
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر یوسف",
+                "پێغەمبەر محەمەد"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Prophet Sulaiman was granted the miracle of understanding the language of birds and animals.",
+            "ar": "منح النبي سليمان معجزة فهم لغة الطيور والحيوانات.",
+            "ku": "پێغەمبەر سولەیمان موعجیزەی تێگەیشتن لە زمانی باڵندە و ئاژەڵانی پێ بەخشرا."
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "en": "Who was the first Caliph of Islam?",
+            "ar": "من كان أول خليفة للمسلمين؟",
+            "ku": "یەکەم خەلیفەی ئیسلام کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Umar ibn Al-Khattab",
+                "Ali ibn Abi Talib",
+                "Abu Bakr Al-Siddiq",
+                "Uthman ibn Affan"
+            ],
+            "ar": [
+                "عمر بن الخطاب",
+                "علي بن أبي طالب",
+                "أبو بكر الصديق",
+                "عثمان بن عفان"
+            ],
+            "ku": [
+                "عومەر کوڕی خەتتاب",
+                "عەلی کوڕی ئەبی تاڵیب",
+                "ئەبوبەکری سدیق",
+                "عوسمان کوڕی عەفان"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Abu Bakr was the closest friend of the Prophet and the first Caliph.",
+            "ar": "كان أبو بكر أقرب أصدقاء النبي وأول خليفة.",
+            "ku": "ئەبوبەکر نزیکترین هاوڕێی پێغەمبەر و یەکەم خەلیفە بوو."
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "en": "Who was known as \"The Sword of Allah\"?",
+            "ar": "من لقب بـ \"سيف الله المسلول\"؟",
+            "ku": "کێ بە \"شمشێری خودا\" ناسرابوو؟"
+        },
+        "options": {
+            "en": [
+                "Khalid ibn Al-Walid",
+                "Hamza",
+                "Ali",
+                "Umar"
+            ],
+            "ar": [
+                "خالد بن الوليد",
+                "حمزة",
+                "علي",
+                "عمر"
+            ],
+            "ku": [
+                "خالید کوڕی وەلید",
+                "حەمزە",
+                "عەلی",
+                "عومەر"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Khalid ibn Al-Walid was a brilliant general who never lost a battle.",
+            "ar": "كان خالد بن الوليد قائداً عبقرياً لم يخسر معركة قط.",
+            "ku": "خالید کوڕی وەلید سەرکردەیەکی لێهاتوو بوو کە هەرگیز لە جەنگدا نەدۆڕا."
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "en": "Which companion married the Prophet's daughter Fatima?",
+            "ar": "أي صحابي تزوج ابنة النبي فاطمة؟",
+            "ku": "کام هاوەڵ کچی پێغەمبەر (فاتیمە)ی خواست؟"
+        },
+        "options": {
+            "en": [
+                "Uthman",
+                "Abu Bakr",
+                "Ali ibn Abi Talib",
+                "Omar"
+            ],
+            "ar": [
+                "عثمان",
+                "أبو بكر",
+                "علي بن أبي طالب",
+                "عمر"
+            ],
+            "ku": [
+                "عوسمان",
+                "ئەبوبەکر",
+                "عەلی کوڕی ئەبی تاڵیب",
+                "عومەر"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Ali ibn Abi Talib married Fatima and was the father of Hasan and Husayn.",
+            "ar": "تزوج علي بن أبي طالب من فاطمة وكان والد الحسن والحسين.",
+            "ku": "عەلی کوڕی ئەبی تاڵیب فاتیمەی خواست و باوکی حەسەن و حوسێن بوو."
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "en": "Who was the first woman to accept Islam?",
+            "ar": "من كانت أول امرأة تعتنق الإسلام؟",
+            "ku": "یەکەم ئافرەت کێ بوو کە موسڵمان بوو؟"
+        },
+        "options": {
+            "en": [
+                "Aisha",
+                "Khadija",
+                "Fatima",
+                "Mariam"
+            ],
+            "ar": [
+                "عائشة",
+                "خديجة",
+                "فاطمة",
+                "مريم"
+            ],
+            "ku": [
+                "عائیشە",
+                "خەدیجە",
+                "فاتیمە",
+                "مەریەم"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Khadija was the Prophet's first wife and the first person to believe in his message.",
+            "ar": "كانت خديجة زوجة النبي الأولى وأول من آمن برسالته.",
+            "ku": "خەدیجە یەکەم خێزانی پێغەمبەر بوو و یەکەم کەس بوو بڕوای بە پەیامەکەی هێنا."
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "en": "Which city was the capital of the Abbasid Caliphate?",
+            "ar": "أي مدينة كانت عاصمة الخلافة العباسية؟",
+            "ku": "کام شار پایتەختی خەلافەتی عەباسی بوو؟"
+        },
+        "options": {
+            "en": [
+                "Damascus",
+                "Cairo",
+                "Baghdad",
+                "Mecca"
+            ],
+            "ar": [
+                "دمشق",
+                "القاهرة",
+                "بغداد",
+                "مكة"
+            ],
+            "ku": [
+                "دیمەشق",
+                "قاهیرە",
+                "بەغدا",
+                "مەککە"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Baghdad was the center of learning and science during the Golden Age.",
+            "ar": "كانت بغداد مركز العلم والمعرفة خلال العصر الذهبي.",
+            "ku": "بەغدا ناوەندی زانست و زانیاری بوو لە سەردەمی زێڕیندا."
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "en": "Who is known as the \"Father of Algebra\"?",
+            "ar": "من يعرف بـ \"أبو الجبر\"؟",
+            "ku": "کێ بە \"باوکی جەبر\" ناسراوە؟"
+        },
+        "options": {
+            "en": [
+                "Ibn Sina",
+                "Al-Khwarizmi",
+                "Al-Razi",
+                "Ibn Battuta"
+            ],
+            "ar": [
+                "ابن سينا",
+                "الخوارزمي",
+                "الرازي",
+                "ابن بطوطة"
+            ],
+            "ku": [
+                "ئیبن سینا",
+                "خوارزمی",
+                "ڕازی",
+                "ئیبن بەتوتە"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Al-Khwarizmi was a mathematician whose book introduced Algebra to the world.",
+            "ar": "الخوارزمي عالم رياضيات قدم كتابه علم الجبر للعالم.",
+            "ku": "خوارزمی زانایەکی بیرکاری بوو کە کتێبەکەی زانستی جەبری بە جیهان ناساند."
+        }
+    },
+    {
+        "id": 11,
+        "question": {
+            "en": "Which famous traveler visited many countries?",
+            "ar": "أي رحالة مشهور زار العديد من البلدان؟",
+            "ku": "کام گەڕیدەی بەناوبانگ سەردانی زۆر وڵاتی کرد؟"
+        },
+        "options": {
+            "en": [
+                "Sinbad",
+                "Ibn Battuta",
+                "Marco Polo",
+                "Al-Idrisi"
+            ],
+            "ar": [
+                "سندباد",
+                "ابن بطوطة",
+                "ماركو بولو",
+                "الإدريسي"
+            ],
+            "ku": [
+                "سیندباد",
+                "ئیبن بەتوتە",
+                "مارکۆ پۆلۆ",
+                "ئیدریسی"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Ibn Battuta traveled more than any other explorer in pre-modern history.",
+            "ar": "سافر ابن بطوطة أكثر من أي مستكشف آخر في التاريخ القديم.",
+            "ku": "ئیبن بەتوتە زیاتر لە هەر دۆزەرەوەیەکی تر لە مێژووی کۆندا گەشتی کردووە."
+        }
+    },
+    {
+        "id": 12,
+        "question": {
+            "en": "Where is the Al-Aqsa Mosque located?",
+            "ar": "أين يقع المسجد الأقصى؟",
+            "ku": "مەسجیدی ئەقسا لە کوێیە؟"
+        },
+        "options": {
+            "en": [
+                "Mecca",
+                "Medina",
+                "Jerusalem (Al-Quds)",
+                "Cairo"
+            ],
+            "ar": [
+                "مكة",
+                "المدينة",
+                "القدس",
+                "القاهرة"
+            ],
+            "ku": [
+                "مەککە",
+                "مەدینە",
+                "قودس",
+                "قاهیرە"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Al-Aqsa is the third holiest site in Islam, located in Jerusalem.",
+            "ar": "الأقصى هو ثالث أقدس موقع في الإسلام، ويقع في القدس.",
+            "ku": "ئەقسا سێیەم پیرۆزترین شوێنە لە ئیسلامدا و دەکەوێتە قودس."
+        }
+    },
+    {
+        "id": 13,
+        "question": {
+            "en": "What is the name of the Prophet's migration to Medina?",
+            "ar": "ما اسم هجرة النبي إلى المدينة؟",
+            "ku": "ناوی کۆچی پێغەمبەر بۆ مەدینە چییە؟"
+        },
+        "options": {
+            "en": [
+                "Hajj",
+                "Hijra",
+                "Isra",
+                "Umrah"
+            ],
+            "ar": [
+                "الحج",
+                "الهجرة",
+                "الإسراء",
+                "العمرة"
+            ],
+            "ku": [
+                "حەج",
+                "هیجرە",
+                "ئیسرا",
+                "عەمرە"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Hijra marks the beginning of the Islamic calendar.",
+            "ar": "الهجرة تمثل بداية التقويم الإسلامي.",
+            "ku": "هیجرە سەرەتای ساڵنامەی کۆچییە."
+        }
+    },
+    {
+        "id": 14,
+        "question": {
+            "en": "Who built the Taj Mahal?",
+            "ar": "من بنى تاج محل؟",
+            "ku": "کێ تاج مەحەلی دروست کرد؟"
+        },
+        "options": {
+            "en": [
+                "Shah Jahan",
+                "Akbar",
+                "Suleiman",
+                "Saladin"
+            ],
+            "ar": [
+                "شاه جاهان",
+                "أكبر",
+                "سليمان",
+                "صلاح الدين"
+            ],
+            "ku": [
+                "شا جیهان",
+                "ئەقبەر",
+                "سولەیمان",
+                "سەلاحەدین"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Shah Jahan, a Muslim Mughal emperor, built it in memory of his wife.",
+            "ar": "بناه الإمبراطور المغولي المسلم شاه جاهان تخليداً لذكرى زوجته.",
+            "ku": "شا جیهان، ئیمپراتۆری موسڵمانی مەغۆلی، بۆ یادکردنەوەی خێزانەکەی دروستی کرد."
+        }
+    },
+    {
+        "id": 15,
+        "question": {
+            "en": "How many times do Muslims pray a day?",
+            "ar": "كم مرة يصلي المسلمون في اليوم؟",
+            "ku": "موسڵمانان ڕۆژی چەند جار نوێژ دەکەن؟"
+        },
+        "options": {
+            "en": [
+                "3",
+                "4",
+                "5",
+                "6"
+            ],
+            "ar": [
+                "٣",
+                "٤",
+                "٥",
+                "٦"
+            ],
+            "ku": [
+                "٣",
+                "٤",
+                "٥",
+                "٦"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Muslims pray five times: Fajr, Dhuhr, Asr, Maghrib, and Isha.",
+            "ar": "يصلي المسلمون خمس مرات: الفجر، الظهر، العصر، المغرب، والعشاء.",
+            "ku": "موسڵمانان پێنج جار نوێژ دەکەن: بەیانی، نیوەڕۆ، عەسر، مەغریب و عیشا."
+        }
+    },
+    {
+        "id": 16,
+        "question": {
+            "en": "Which month do Muslims fast?",
+            "ar": "في أي شهر يصوم المسلمون؟",
+            "ku": "موسڵمانان لە کام مانگدا بەڕۆژوو دەبن؟"
+        },
+        "options": {
+            "en": [
+                "Shawwal",
+                "Ramadan",
+                "Muharram",
+                "Safar"
+            ],
+            "ar": [
+                "شوال",
+                "رمضان",
+                "محرم",
+                "صفر"
+            ],
+            "ku": [
+                "شەوال",
+                "ڕەمەزان",
+                "موحەڕەم",
+                "سەفەر"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Ramadan is the holy month of fasting.",
+            "ar": "رمضان هو شهر الصيام المقدس.",
+            "ku": "ڕەمەزان مانگی پیرۆزی ڕۆژووگرتنە."
+        }
+    },
+    {
+        "id": 17,
+        "question": {
+            "en": "What is the holy book of Islam?",
+            "ar": "ما هو كتاب الإسلام المقدس؟",
+            "ku": "کتێبی پیرۆزی ئیسلام چییە؟"
+        },
+        "options": {
+            "en": [
+                "Bible",
+                "Torah",
+                "Quran",
+                "Zabur"
+            ],
+            "ar": [
+                "الإنجيل",
+                "التوراة",
+                "القرآن",
+                "الزبور"
+            ],
+            "ku": [
+                "ئینجیل",
+                "تەوڕات",
+                "قورئان",
+                "زەبوور"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Quran was revealed to Prophet Muhammad (PBUH).",
+            "ar": "نزل القرآن على النبي محمد (ص).",
+            "ku": "قورئان بۆ پێغەمبەر محەمەد (د.خ) دابەزیوە."
+        }
+    },
+    {
+        "id": 18,
+        "question": {
+            "en": "What is the first month of the Islamic calendar?",
+            "ar": "ما هو أول شهر في التقويم الإسلامي؟",
+            "ku": "یەکەم مانگی ساڵنامەی کۆچی کامەیە؟"
+        },
+        "options": {
+            "en": [
+                "Ramadan",
+                "Muharram",
+                "Rajab",
+                "Shaban"
+            ],
+            "ar": [
+                "رمضان",
+                "محرم",
+                "رجب",
+                "شعبان"
+            ],
+            "ku": [
+                "ڕەمەزان",
+                "موحەڕەم",
+                "ڕەجەب",
+                "شەعبان"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Muharram marks the Islamic New Year.",
+            "ar": "محرم يمثل رأس السنة الهجرية.",
+            "ku": "موحەڕەم سەرەتای ساڵی نوێی کۆچییە."
+        }
+    },
+    {
+        "id": 19,
+        "question": {
+            "en": "Which angel brought the Quran to the Prophet?",
+            "ar": "أي ملاك أنزل القرآن على النبي؟",
+            "ku": "کام فریشتە قورئانی بۆ پێغەمبەر هێنا؟"
+        },
+        "options": {
+            "en": [
+                "Mikael",
+                "Israfil",
+                "Jibreel (Gabriel)",
+                "Azrael"
+            ],
+            "ar": [
+                "ميكائيل",
+                "إسرافيل",
+                "جبريل",
+                "عزرائيل"
+            ],
+            "ku": [
+                "میکائیل",
+                "ئیسرافیل",
+                "جبریل",
+                "عیزرائیل"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Angel Jibreel revealed the Quran to the Prophet over 23 years.",
+            "ar": "أنزل الملك جبريل القرآن على النبي على مدى 23 عاماً.",
+            "ku": "فریشتە جبریل قورئانی لە ماوەی ٢٣ ساڵدا بۆ پێغەمبەر دابەزاند."
+        }
+    },
+    {
+        "id": 20,
+        "question": {
+            "en": "Who was the great nurse in early Islam?",
+            "ar": "من كانت الممرضة العظيمة في صدر الإسلام؟",
+            "ku": "پەرستارە گەورەکەی سەرەتای ئیسلام کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Rufaydah Al-Aslamia",
+                "Khadija",
+                "Sumayyah",
+                "Asiya"
+            ],
+            "ar": [
+                "رفيدة الأسلمية",
+                "خديجة",
+                "سمية",
+                "آسية"
+            ],
+            "ku": [
+                "ڕوفەیدە ئەلئەسلەمی",
+                "خەدیجە",
+                "سومەیە",
+                "ئاسیە"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Rufaydah Al-Aslamia is considered the first female nurse in Islamic history.",
+            "ar": "تعتبر رفيدة الأسلمية أول ممرضة في التاريخ الإسلامي.",
+            "ku": "ڕوفەیدە ئەلئەسلەمی بە یەکەم پەرستاری ئافرەت لە مێژووی ئیسلامدا دادەنرێت."
+        }
+    },
+    {
+        "id": 21,
+        "question": {
+            "en": "Which mosque has a green dome?",
+            "ar": "أي مسجد له قبة خضراء؟",
+            "ku": "کام مزگەوت قوبەی سەوزی هەیە؟"
+        },
+        "options": {
+            "en": [
+                "Al-Aqsa",
+                "The Prophet's Mosque (Al-Masjid an-Nabawi)",
+                "Grand Mosque in Mecca",
+                "Blue Mosque"
+            ],
+            "ar": [
+                "الأقصى",
+                "المسجد النبوي",
+                "المسجد الحرام",
+                "المسجد الأزرق"
+            ],
+            "ku": [
+                "ئەقسا",
+                "مزگەوتی پێغەمبەر",
+                "مەسجیدی حەرام",
+                "مزگەوتی شین"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Green Dome covers the tomb of the Prophet Muhammad (PBUH) in Medina.",
+            "ar": "تغطي القبة الخضراء قبر النبي محمد (ص) في المدينة المنورة.",
+            "ku": "قوبە سەوزەکە گۆڕی پێغەمبەر محەمەد (د.خ) لە مەدینە دادەپۆشێت."
+        }
+    },
+    {
+        "id": 22,
+        "question": {
+            "en": "What does \"Islam\" mean?",
+            "ar": "ماذا تعني كلمة \"إسلام\"؟",
+            "ku": "وشەی \"ئیسلام\" واتای چییە؟"
+        },
+        "options": {
+            "en": [
+                "War",
+                "Submission\/Peace",
+                "Power",
+                "Wealth"
+            ],
+            "ar": [
+                "حرب",
+                "استسلام\/سلام",
+                "قوة",
+                "ثروة"
+            ],
+            "ku": [
+                "جەنگ",
+                "تەسلیمبوون\/ئاشتی",
+                "هێز",
+                "سامان"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Islam comes from the root word \"Salam\" meaning peace and submission to God.",
+            "ar": "الإسلام يأتي من جذر كلمة \"سلام\" وتعني السلام والاستسلام لله.",
+            "ku": "ئیسلام لە وشەی \"سەلام\"ەوە هاتووە کە واتای ئاشتی و تەسلیمبوونە بۆ خودا."
+        }
+    },
+    {
+        "id": 23,
+        "question": {
+            "en": "Who was Salahuddin Ayyubi?",
+            "ar": "من هو صلاح الدين الأيوبي؟",
+            "ku": "سەلاحەدینی ئەییووبی کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "A Scientist",
+                "A Great Leader\/Sultan",
+                "A Poet",
+                "A Doctor"
+            ],
+            "ar": [
+                "عالم",
+                "قائد عظيم\/سلطان",
+                "شاعر",
+                "طبيب"
+            ],
+            "ku": [
+                "زانایەک",
+                "سەرکردەیەکی مەزن\/سوڵتان",
+                "شاعیرێک",
+                "پزیشکێک"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Salahuddin was the first Sultan of Egypt and Syria and founder of the Ayyubid dynasty.",
+            "ar": "كان صلاح الدين أول سلطان لمصر وسوريا ومؤسس الدولة الأيوبية.",
+            "ku": "سەلاحەدین یەکەم سوڵتانی میسر و سووریا بوو و دامەزرێنەری دەسەڵاتی ئەییووبی بوو."
+        }
+    },
+    {
+        "id": 24,
+        "question": {
+            "en": "Which country has the largest Muslim population?",
+            "ar": "أي دولة لديها أكبر عدد من المسلمين؟",
+            "ku": "کام وڵات زۆرترین دانیشتووانی موسڵمانی هەیە؟"
+        },
+        "options": {
+            "en": [
+                "Saudi Arabia",
+                "Indonesia",
+                "Pakistan",
+                "Egypt"
+            ],
+            "ar": [
+                "السعودية",
+                "إندونيسيا",
+                "باكستان",
+                "مصر"
+            ],
+            "ku": [
+                "سعودیە",
+                "ئیندۆنیزیا",
+                "پاکستان",
+                "میسر"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Indonesia is home to the world's largest Muslim population.",
+            "ar": "إندونيسيا هي موطن لأكبر عدد من المسلمين في العالم.",
+            "ku": "ئیندۆنیزیا شوێنی زۆرترین دانیشتووانی موسڵمانی جیهانە."
+        }
+    },
+    {
+        "id": 25,
+        "question": {
+            "en": "What is the Zamzam well?",
+            "ar": "ما هو بئر زمزم؟",
+            "ku": "بیری زەمزەم چییە؟"
+        },
+        "options": {
+            "en": [
+                "A river",
+                "A holy well in Mecca",
+                "A lake",
+                "A sea"
+            ],
+            "ar": [
+                "نهر",
+                "بئر مقدس في مكة",
+                "بحيرة",
+                "بحر"
+            ],
+            "ku": [
+                "ڕووبارێک",
+                "بیرێکی پیرۆز لە مەککە",
+                "دەریاچەیەک",
+                "دەریایەک"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Zamzam is a miraculously generated source of water from God, which appeared when Hajar and Ismail were thirsty.",
+            "ar": "زمزم هو مصدر ماء معجزة من الله، ظهر عندما كان هاجر وإسماعيل عطشى.",
+            "ku": "زەمزەم سەرچاوەیەکی ئاوی موعجیزەیە لەلایەن خوداوە، کە دەرکەوت کاتێک هاجەر و ئیسماعیل تینوویان بوو."
+        }
+    },
+    {
+        "id": 26,
+        "question": {
+            "en": "Who was the mother of Prophet Isa (Jesus)?",
+            "ar": "من كانت أم النبي عيسى؟",
+            "ku": "دایکی پێغەمبەر عیسا کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Khadija",
+                "Aisha",
+                "Mariam (Mary)",
+                "Fatima"
+            ],
+            "ar": [
+                "خديجة",
+                "عائشة",
+                "مريم",
+                "فاطمة"
+            ],
+            "ku": [
+                "خەدیجە",
+                "عائیشە",
+                "مەریەم",
+                "فاتیمە"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "Mariam is the only woman mentioned by name in the Quran.",
+            "ar": "مريم هي المرأة الوحيدة المذكورة بالاسم في القرآن.",
+            "ku": "مەریەم تاکە ئافرەتە کە ناوی لە قورئاندا هاتووە."
+        }
+    },
+    {
+        "id": 27,
+        "question": {
+            "en": "How many surahs are in the Quran?",
+            "ar": "كم عدد السور في القرآن؟",
+            "ku": "چەند سووڕەت لە قورئاندا هەیە؟"
+        },
+        "options": {
+            "en": [
+                "100",
+                "114",
+                "120",
+                "99"
+            ],
+            "ar": [
+                "١٠٠",
+                "١١٤",
+                "١٢٠",
+                "٩٩"
+            ],
+            "ku": [
+                "١٠٠",
+                "١١٤",
+                "١٢٠",
+                "٩٩"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "The Quran contains 114 chapters called Surahs.",
+            "ar": "يحتوي القرآن على 114 فصلاً تسمى سوراً.",
+            "ku": "قورئان ١١٤ بەشی تێدایە کە پێیان دەوترێت سووڕەت."
+        }
+    },
+    {
+        "id": 28,
+        "question": {
+            "en": "What is the call to prayer called?",
+            "ar": "ماذا يسمى النداء للصلاة؟",
+            "ku": "بانگکردن بۆ نوێژ چی پێدەوترێت؟"
+        },
+        "options": {
+            "en": [
+                "Zakat",
+                "Adhan",
+                "Hajj",
+                "Salah"
+            ],
+            "ar": [
+                "زكاة",
+                "أذان",
+                "حج",
+                "صلاة"
+            ],
+            "ku": [
+                "زەکات",
+                "بانگ",
+                "حەج",
+                "نوێژ"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": "The Adhan is called out by the Muezzin five times a day.",
+            "ar": "ينادي المؤذن بالأذان خمس مرات في اليوم.",
+            "ku": "بانگبێژ ڕۆژی پێنج جار بانگ دەدات."
+        }
+    },
+    {
+        "id": 29,
+        "question": {
+            "en": "Which animal accompanied the sleepers of the cave (Ashab al-Kahf)?",
+            "ar": "أي حيوان رافق أصحاب الكهف؟",
+            "ku": "کام ئاژەڵ یاوەری هاوەڵانی ئەشکەوت بوو؟"
+        },
+        "options": {
+            "en": [
+                "Cat",
+                "Dog",
+                "Bird",
+                "Horse"
+            ],
+            "ar": [
+                "قطة",
+                "كلب",
+                "طائر",
+                "حصان"
+            ],
+            "ku": [
+                "پشیلە",
+                "سەگ",
+                "باڵندە",
+                "ئەسپ"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Their dog Qitmir guarded the entrance of the cave.",
+            "ar": "كان كلبهم قطمير يحرس مدخل الكهف.",
+            "ku": "سەگەکەیان (قیتمیر) پاسەوانی دەرگای ئەشکەوتەکەی دەکرد."
+        }
+    },
+    {
+        "id": 30,
+        "question": {
+            "en": "Who was the first martyr in Islam?",
+            "ar": "من كان أول شهيد في الإسلام؟",
+            "ku": "یەکەم شەهیدی ئیسلام کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Hamza",
+                "Sumayyah",
+                "Bilal",
+                "Yasir"
+            ],
+            "ar": [
+                "حمزة",
+                "سمية",
+                "بلال",
+                "ياسر"
+            ],
+            "ku": [
+                "حەمزە",
+                "سومەیە",
+                "بیلال",
+                "یاسر"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": "Sumayyah bint Khayyat was the first person to be martyred for accepting Islam.",
+            "ar": "كانت سمية بنت خياط أول شخص يستشهد لقبوله الإسلام.",
+            "ku": "سومەیە کچی خەیات یەکەم کەس بوو کە شەهید بوو لەبەر قبوڵکردنی ئیسلام."
+        }
+    }
+,
+    {
+        "id": 1,
+        "question": {
+            "en": "Who was the very first Prophet?",
+            "ar": "من كان أول نبي؟",
+            "ku": "یەکەمین پێغەمبەر کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Nuh",
+                "Prophet Adam",
+                "Prophet Ibrahim",
+                "Prophet Musa"
+            ],
+            "ar": [
+                "النبي نوح",
+                "النبي آدم",
+                "النبي إبراهيم",
+                "النبي موسى"
+            ],
+            "ku": [
+                "پێغەمبەر نوح",
+                "پێغەمبەر ئادەم",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر موسا"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "en": "Which Prophet built a giant Ark (Ship)?",
+            "ar": "أي نبي بنى سفينة عملاقة؟",
+            "ku": "کام پێغەمبەر کەشتییەکی گەورەی دروست کرد؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Nuh (Noah)",
+                "Prophet Salih",
+                "Prophet Yunus",
+                "Prophet Hud"
+            ],
+            "ar": [
+                "النبي نوح",
+                "النبي صالح",
+                "النبي يونس",
+                "النبي هود"
+            ],
+            "ku": [
+                "پێغەمبەر نوح",
+                "پێغەمبەر ساڵح",
+                "پێغەمبەر یونس",
+                "پێغەمبەر هوود"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "en": "God commanded the fire to be cool for which Prophet?",
+            "ar": "أمر الله النار أن تكون برداً وسلاماً على أي نبي؟",
+            "ku": "خودا فەرمانی بە ئاگر کرد سارد بێتەوە لەسەر کام پێغەمبەر؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Musa",
+                "Prophet Isa",
+                "Prophet Ibrahim (Abraham)",
+                "Prophet Lut"
+            ],
+            "ar": [
+                "النبي موسى",
+                "النبي عيسى",
+                "النبي إبراهيم",
+                "النبي لوط"
+            ],
+            "ku": [
+                "پێغەمبەر موسا",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر لووت"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "en": "Which Prophet could cure the blind and sick?",
+            "ar": "أي نبي كان يشفي الأكمه والأبرص؟",
+            "ku": "کام پێغەمبەر دەیتوانی کوێر و نەخۆش چاک بکاتەوە؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Isa (Jesus)",
+                "Prophet Ayoub",
+                "Prophet Yahya",
+                "Prophet Idris"
+            ],
+            "ar": [
+                "النبي عيسى",
+                "النبي أيوب",
+                "النبي يحيى",
+                "النبي إدريس"
+            ],
+            "ku": [
+                "پێغەمبەر عیسا",
+                "پێغەمبەر ئەیووب",
+                "پێغەمبەر یەحیا",
+                "پێغەمبەر ئیدریس"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "en": "Which Prophet spoke to Allah directly?",
+            "ar": "أي نبي كلم الله مباشرة؟",
+            "ku": "کام پێغەمبەر ڕاستەوخۆ قسەی لەگەڵ خودا کرد؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Muhammad",
+                "Prophet Musa (Moses)",
+                "Prophet Ibrahim",
+                "Prophet Ismail"
+            ],
+            "ar": [
+                "النبي محمد",
+                "النبي موسى",
+                "النبي إبراهيم",
+                "النبي إسماعيل"
+            ],
+            "ku": [
+                "پێغەمبەر محەمەد",
+                "پێغەمبەر موسا",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر ئیسماعیل"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "en": "Which Prophet was extremely patient during his illness?",
+            "ar": "أي نبي كان صبوراً جداً أثناء مرضه؟",
+            "ku": "کام پێغەمبەر زۆر بەسەبر بوو لە کاتی نەخۆشیدا؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Ayoub (Job)",
+                "Prophet Yunus",
+                "Prophet Yaqub",
+                "Prophet Yusuf"
+            ],
+            "ar": [
+                "النبي أيوب",
+                "النبي يونس",
+                "النبي يعقوب",
+                "النبي يوسف"
+            ],
+            "ku": [
+                "پێغەمبەر ئەیووب",
+                "پێغەمبەر یونس",
+                "پێغەمبەر یەعقوب",
+                "پێغەمبەر یوسف"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "en": "Which Prophet had a stick that turned into a snake?",
+            "ar": "أي نبي كانت لديه عصا تتحول إلى ثعبان؟",
+            "ku": "کام پێغەمبەر دارەکەی دەبوو بە مار؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Sulaiman",
+                "Prophet Dawud",
+                "Prophet Musa",
+                "Prophet Harun"
+            ],
+            "ar": [
+                "النبي سليمان",
+                "النبي داود",
+                "النبي موسى",
+                "النبي هارون"
+            ],
+            "ku": [
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر داوود",
+                "پێغەمبەر موسا",
+                "پێغەمبەر هاروون"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "en": "Who was the brother of Prophet Musa?",
+            "ar": "من كان أخو النبي موسى؟",
+            "ku": "برای پێغەمبەر موسا کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Harun (Aaron)",
+                "Prophet Yusuf",
+                "Prophet Ismail",
+                "Prophet Ishaq"
+            ],
+            "ar": [
+                "النبي هارون",
+                "النبي يوسف",
+                "النبي إسماعيل",
+                "النبي إسحاق"
+            ],
+            "ku": [
+                "پێغەمبەر هاروون",
+                "پێغەمبەر یوسف",
+                "پێغەمبەر ئیسماعیل",
+                "پێغەمبەر ئیسحاق"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "en": "Which Prophet was thrown into a well by his brothers?",
+            "ar": "أي نبي ألقاه إخوته في البئر؟",
+            "ku": "کام پێغەمبەر لەلایەن براکانیەوە خرایە بیرەوە؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Yusuf (Joseph)",
+                "Prophet Yunus",
+                "Prophet Yahya",
+                "Prophet Idrees"
+            ],
+            "ar": [
+                "النبي يوسف",
+                "النبي يونس",
+                "النبي يحيى",
+                "النبي إدريس"
+            ],
+            "ku": [
+                "پێغەمبەر یوسف",
+                "پێغەمبەر یونس",
+                "پێغەمبەر یەحیا",
+                "پێغەمبەر ئیدریس"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "en": "Which Prophet was given the book \"Zabur\" (Psalms)?",
+            "ar": "أي نبي أُعطي كتاب \"الزبور\"؟",
+            "ku": "کام پێغەمبەر کتێبی \"زەبوور\"ی پێدرا؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Isa",
+                "Prophet Dawud (David)",
+                "Prophet Musa",
+                "Prophet Ibrahim"
+            ],
+            "ar": [
+                "النبي عيسى",
+                "النبي داود",
+                "النبي موسى",
+                "النبي إبراهيم"
+            ],
+            "ku": [
+                "پێغەمبەر عیسا",
+                "پێغەمبەر داوود",
+                "پێغەمبەر موسا",
+                "پێغەمبەر ئیبراهیم"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 11,
+        "question": {
+            "en": "Which Prophet is known as the \"Friend of Allah\" (Khalilullah)?",
+            "ar": "أي نبي يعرف بـ \"خليل الله\"؟",
+            "ku": "کام پێغەمبەر بە \"خەلیل اللە\" (دۆستی خودا) ناسراوە؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Muhammad",
+                "Prophet Ibrahim",
+                "Prophet Adam",
+                "Prophet Nuh"
+            ],
+            "ar": [
+                "النبي محمد",
+                "النبي إبراهيم",
+                "النبي آدم",
+                "النبي نوح"
+            ],
+            "ku": [
+                "پێغەمبەر محەمەد",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر ئادەم",
+                "پێغەمبەر نوح"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 12,
+        "question": {
+            "en": "The camel was a miracle for which Prophet?",
+            "ar": "كانت الناقة معجزة لأي نبي؟",
+            "ku": "وشتر موعجیزەی کام پێغەمبەر بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Salih",
+                "Prophet Hud",
+                "Prophet Shuayb",
+                "Prophet Lut"
+            ],
+            "ar": [
+                "النبي صالح",
+                "النبي هود",
+                "النبي شعيب",
+                "النبي لوط"
+            ],
+            "ku": [
+                "پێغەمبەر ساڵح",
+                "پێغەمبەر هوود",
+                "پێغەمبەر شوعەیب",
+                "پێغەمبەر لووت"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 13,
+        "question": {
+            "en": "Which Prophet split the moon?",
+            "ar": "أي نبي انشق له القمر؟",
+            "ku": "کام پێغەمبەر مانگی بۆ کەرت بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Musa",
+                "Prophet Isa",
+                "Prophet Muhammad (PBUH)",
+                "Prophet Ibrahim"
+            ],
+            "ar": [
+                "النبي موسى",
+                "النبي عيسى",
+                "النبي محمد (ص)",
+                "النبي إبراهيم"
+            ],
+            "ku": [
+                "پێغەمبەر موسا",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر محەمەد (د.خ)",
+                "پێغەمبەر ئیبراهیم"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 14,
+        "question": {
+            "en": "Who was the father of Prophet Ismail?",
+            "ar": "من كان والد النبي إسماعيل؟",
+            "ku": "باوکی پێغەمبەر ئیسماعیل کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Yaqub",
+                "Prophet Ibrahim",
+                "Prophet Ishaq",
+                "Prophet Yusuf"
+            ],
+            "ar": [
+                "النبي يعقوب",
+                "النبي إبراهيم",
+                "النبي إسحاق",
+                "النبي يوسف"
+            ],
+            "ku": [
+                "پێغەمبەر یەعقوب",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر ئیسحاق",
+                "پێغەمبەر یوسف"
+            ]
+        },
+        "correct_answer": "B",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 15,
+        "question": {
+            "en": "Which Prophet lived inside a whale for 40 days?",
+            "ar": "أي نبي عاش داخل الحوت لمدة 40 يوماً؟",
+            "ku": "کام پێغەمبەر ٤٠ ڕۆژ لەناو نەهەنگدا ژیا؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Yunus",
+                "Prophet Nuh",
+                "Prophet Musa",
+                "Prophet Harun"
+            ],
+            "ar": [
+                "النبي يونس",
+                "النبي نوح",
+                "النبي موسى",
+                "النبي هارون"
+            ],
+            "ku": [
+                "پێغەمبەر یونس",
+                "پێغەمبەر نوح",
+                "پێغەمبەر موسا",
+                "پێغەمبەر هاروون"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    }
+,
+    {
+        "id": 16,
+        "question": {
+            "en": "Which Prophet could talk to animals and control the wind?",
+            "ar": "أي نبي كان يستطيع التحدث مع الحيوانات والتحكم في الرياح؟",
+            "ku": "کام پێغەمبەر دەیتوانی قسە لەگەڵ ئاژەڵان بکات و بای کۆنترۆڵ بکات؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Sulaiman (Solomon)",
+                "Prophet Dawud",
+                "Prophet Idris",
+                "Prophet Zakariya"
+            ],
+            "ar": [
+                "النبي سليمان",
+                "النبي داود",
+                "النبي إدريس",
+                "النبي زكريا"
+            ],
+            "ku": [
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر داوود",
+                "پێغەمبەر ئیدریس",
+                "پێغەمبەر زەکەریا"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 17,
+        "question": {
+            "en": "Which Prophet was given the Injil (Gospel)?",
+            "ar": "أي نبي أُعطي الإنجيل؟",
+            "ku": "کام پێغەمبەر ئینجیلی پێدرا؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Isa (Jesus)",
+                "Prophet Yahya",
+                "Prophet Zakariya",
+                "Prophet Ilyas"
+            ],
+            "ar": [
+                "النبي عيسى",
+                "النبي يحيى",
+                "النبي زكريا",
+                "النبي إلياس"
+            ],
+            "ku": [
+                "پێغەمبەر عیسا",
+                "پێغەمبەر یەحیا",
+                "پێغەمبەر زەکەریا",
+                "پێغەمبەر ئیلیاس"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 18,
+        "question": {
+            "en": "Which Prophet was given the Tawrat (Torah)?",
+            "ar": "أي نبي أُعطي التوراة؟",
+            "ku": "کام پێغەمبەر تەوراتی پێدرا؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Musa (Moses)",
+                "Prophet Harun",
+                "Prophet Dawud",
+                "Prophet Ibrahim"
+            ],
+            "ar": [
+                "النبي موسى",
+                "النبي هارون",
+                "النبي داود",
+                "النبي إبراهيم"
+            ],
+            "ku": [
+                "پێغەمبەر موسا",
+                "پێغەمبەر هاروون",
+                "پێغەمبەر داوود",
+                "پێغەمبەر ئیبراهیم"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 19,
+        "question": {
+            "en": "Who was the father of Prophet Yusuf?",
+            "ar": "من كان والد النبي يوسف؟",
+            "ku": "باوکی پێغەمبەر یوسف کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Yaqub (Jacob)",
+                "Prophet Ishaq",
+                "Prophet Ibrahim",
+                "Prophet Ismail"
+            ],
+            "ar": [
+                "النبي يعقوب",
+                "النبي إسحاق",
+                "النبي إبراهيم",
+                "النبي إسماعيل"
+            ],
+            "ku": [
+                "پێغەمبەر یەعقوب",
+                "پێغەمبەر ئیسحاق",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر ئیسماعیل"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 20,
+        "question": {
+            "en": "Which Prophet's wife was turned into a pillar of salt?",
+            "ar": "زوجة أي نبي تحولت إلى عمود من الملح؟",
+            "ku": "ژنی کام پێغەمبەر بوو بە کۆڵەکەیەکی خوێ؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Lut (Lot)",
+                "Prophet Nuh",
+                "Prophet Hud",
+                "Prophet Salih"
+            ],
+            "ar": [
+                "النبي لوط",
+                "النبي نوح",
+                "النبي هود",
+                "النبي صالح"
+            ],
+            "ku": [
+                "پێغەمبەر لووت",
+                "پێغەمبەر نوح",
+                "پێغەمبەر هوود",
+                "پێغەمبەر ساڵح"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 21,
+        "question": {
+            "en": "Which Prophet is the last and final messenger?",
+            "ar": "من هو النبي الخاتم والرسول الأخير؟",
+            "ku": "کام پێغەمبەر دوایین پێغەمبەر و نێردراوە؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Muhammad (PBUH)",
+                "Prophet Isa",
+                "Prophet Musa",
+                "Prophet Ibrahim"
+            ],
+            "ar": [
+                "النبي محمد (ص)",
+                "النبي عيسى",
+                "النبي موسى",
+                "النبي إبراهيم"
+            ],
+            "ku": [
+                "پێغەمبەر محەمەد (د.خ)",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر موسا",
+                "پێغەمبەر ئیبراهیم"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 22,
+        "question": {
+            "en": "Which Prophet was raised to the heavens without dying?",
+            "ar": "أي نبي رُفع إلى السماء دون أن يموت؟",
+            "ku": "کام پێغەمبەر بێ ئەوەی بمرێت بەرزکرایەوە بۆ ئاسمان؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Isa",
+                "Prophet Idris",
+                "Both A and B",
+                "Prophet Ilyas"
+            ],
+            "ar": [
+                "النبي عيسى",
+                "النبي إدريس",
+                "كلاهما أ و ب",
+                "النبي إلياس"
+            ],
+            "ku": [
+                "پێغەمبەر عیسا",
+                "پێغەمبەر ئیدریس",
+                "هەردووکی أ و ب",
+                "پێغەمبەر ئیلیاس"
+            ]
+        },
+        "correct_answer": "C",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 23,
+        "question": {
+            "en": "Which Prophet had the ability to interpret dreams?",
+            "ar": "أي نبي كان لديه القدرة على تفسير الأحلام؟",
+            "ku": "کام پێغەمبەر توانای لێکدانەوەی خەونی هەبوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Yusuf",
+                "Prophet Yaqub",
+                "Prophet Sulaiman",
+                "Prophet Daniel"
+            ],
+            "ar": [
+                "النبي يوسف",
+                "النبي يعقوب",
+                "النبي سليمان",
+                "النبي دانيال"
+            ],
+            "ku": [
+                "پێغەمبەر یوسف",
+                "پێغەمبەر یەعقوب",
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر دانیال"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 10,
+        "difficulty": "easy",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 24,
+        "question": {
+            "en": "Who was the father of Prophet Yahya?",
+            "ar": "من كان والد النبي يحيى؟",
+            "ku": "باوکی پێغەمبەر یەحیا کێ بوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Zakariya",
+                "Prophet Isa",
+                "Prophet Imran",
+                "Prophet Harun"
+            ],
+            "ar": [
+                "النبي زكريا",
+                "النبي عيسى",
+                "النبي عمران",
+                "النبي هارون"
+            ],
+            "ku": [
+                "پێغەمبەر زەکەریا",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر عیمران",
+                "پێغەمبەر هاروون"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 25,
+        "question": {
+            "en": "Which Prophet is buried in Hebron (Al-Khalil)?",
+            "ar": "أي نبي مدفون في الخليل؟",
+            "ku": "کام پێغەمبەر لە خەلیل نێژراوە؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Ibrahim",
+                "Prophet Musa",
+                "Prophet Isa",
+                "Prophet Adam"
+            ],
+            "ar": [
+                "النبي إبراهيم",
+                "النبي موسى",
+                "النبي عيسى",
+                "النبي آدم"
+            ],
+            "ku": [
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر موسا",
+                "پێغەمبەر عیسا",
+                "پێغەمبەر ئادەم"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 26,
+        "question": {
+            "en": "Which Prophet helped to rebuild the Kaaba?",
+            "ar": "أي نبي ساعد في إعادة بناء الكعبة؟",
+            "ku": "کام پێغەمبەر یارمەتی دا لە بنیادنانەوەی کەعبە؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Ibrahim and Ismail",
+                "Prophet Adam",
+                "Prophet Nuh",
+                "Prophet Muhammad"
+            ],
+            "ar": [
+                "النبي إبراهيم وإسماعيل",
+                "النبي آدم",
+                "النبي نوح",
+                "النبي محمد"
+            ],
+            "ku": [
+                "پێغەمبەر ئیبراهیم و ئیسماعیل",
+                "پێغەمبەر ئادەم",
+                "پێغەمبەر نوح",
+                "پێغەمبەر محەمەد"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 27,
+        "question": {
+            "en": "How many years did Prophet Nuh call his people to Islam?",
+            "ar": "كم سنة دعا النبي نوح قومه إلى الإسلام؟",
+            "ku": "پێغەمبەر نوح چەند ساڵ گەلەکەی بانگهێشتی ئیسلام کرد؟"
+        },
+        "options": {
+            "en": [
+                "950 years",
+                "500 years",
+                "750 years",
+                "1000 years"
+            ],
+            "ar": [
+                "950 سنة",
+                "500 سنة",
+                "750 سنة",
+                "1000 سنة"
+            ],
+            "ku": [
+                "٩٥٠ ساڵ",
+                "٥٠٠ ساڵ",
+                "٧٥٠ ساڵ",
+                "١٠٠٠ ساڵ"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 28,
+        "question": {
+            "en": "Which Prophet was known for his beautiful voice?",
+            "ar": "أي نبي كان معروفاً بصوته الجميل؟",
+            "ku": "کام پێغەمبەر بە دەنگی جوانی ناسرابوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Dawud",
+                "Prophet Sulaiman",
+                "Prophet Musa",
+                "Prophet Harun"
+            ],
+            "ar": [
+                "النبي داود",
+                "النبي سليمان",
+                "النبي موسى",
+                "النبي هارون"
+            ],
+            "ku": [
+                "پێغەمبەر داوود",
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر موسا",
+                "پێغەمبەر هاروون"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 29,
+        "question": {
+            "en": "Which Prophet made armor and chain mail?",
+            "ar": "أي نبي صنع الدروع والزرد؟",
+            "ku": "کام پێغەمبەر زرێ و زنجیری دروست کرد؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Dawud",
+                "Prophet Sulaiman",
+                "Prophet Ibrahim",
+                "Prophet Nuh"
+            ],
+            "ar": [
+                "النبي داود",
+                "النبي سليمان",
+                "النبي إبراهيم",
+                "النبي نوح"
+            ],
+            "ku": [
+                "پێغەمبەر داوود",
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر ئیبراهیم",
+                "پێغەمبەر نوح"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 20,
+        "difficulty": "hard",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    },
+    {
+        "id": 30,
+        "question": {
+            "en": "Which Prophet became a king and had control over jinn?",
+            "ar": "أي نبي أصبح ملكاً وكان له سيطرة على الجن؟",
+            "ku": "کام پێغەمبەر بوو بە پاشا و کۆنترۆڵی بەسەر جنەکاندا هەبوو؟"
+        },
+        "options": {
+            "en": [
+                "Prophet Sulaiman",
+                "Prophet Dawud",
+                "Prophet Yusuf",
+                "Prophet Dhul-Kifl"
+            ],
+            "ar": [
+                "النبي سليمان",
+                "النبي داود",
+                "النبي يوسف",
+                "النبي ذو الكفل"
+            ],
+            "ku": [
+                "پێغەمبەر سولەیمان",
+                "پێغەمبەر داوود",
+                "پێغەمبەر یوسف",
+                "پێغەمبەر زوڵکیفل"
+            ]
+        },
+        "correct_answer": "A",
+        "points": 15,
+        "difficulty": "medium",
+        "explanation": {
+            "en": null,
+            "ar": null,
+            "ku": null
+        }
+    }
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778116840368",
+    "project_id": "xezani-9679f",
+    "storage_bucket": "xezani-9679f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778116840368:android:e1d11d9737fa734f86f475",
+        "android_client_info": {
+          "package_name": "com.armanfatah.xezani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-g227XplcyHmaRxYDuBdVgLMRW7ZnSow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
